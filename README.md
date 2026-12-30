@@ -1,60 +1,70 @@
 # Persean League Additions
 
-**Persean League Additions 0.9.8** · **Starsector 0.98.5a-RC10** · [Downloads](https://github.com/mordzerat/Persean-League-Additions/releases)
+**[Download v0.9.8 (ZIP)](https://github.com/mordzerat/Persean-League-Additions/releases/download/v0.9.8/Persean-League-Additions-0.9.8.zip)** · [Release notes](https://github.com/mordzerat/Persean-League-Additions/releases/tag/v0.9.8)
 
-## About
+**[Starsector 0.98.5a-RC10](https://fractalsoftworks.com/) · Standalone · No required mods**
 
-A ship pack for **[Starsector 0.98.5a-RC10](https://fractalsoftworks.com/)**. It gives the Persean League eight new ships, from a frigate built around one torpedo to a fortress whose walls break away. Each is built around one unusual feature and comes with its own Codex entry and three loadouts. Small thrusters along the flanks light up as the ships turn.
+Line up a frigate’s single siege torpedo, fire a battlecruiser’s main battery over the stern, or hold the line in a fortress that can lose its walls and keep fighting.
 
-Seven of the ships are sold on Persean League markets. The eighth, the Alcazar, is sold only to captains who hold a League commission. League fleets fly all eight, and each has its own blueprint.
+This pack adds **eight Persean League ships, 24 stock loadouts and 12 missions**. Each class has its own Codex entry, three loadouts and an individual blueprint. The League fields all eight. Seven can turn up on ordinary League markets. Buying the **Alcazar** requires a League commission and Cooperative standing.
+
+[Install the pack](#install) · [Find ships in a campaign](#getting-the-ships) · [Try the missions](#missions)
 
 ![The eight ships at the same scale](docs/ships.png)
 
-## Ships
+## Recommended companions
 
-| Ship | Role | Deployment points | What makes it different |
-| --- | --- | ---: | --- |
-| **Petard** | Torpedo frigate | 6 | An open cradle with one siege torpedo. The next round takes 80 seconds to load. |
-| **Gyrfalcon** | Strike destroyer | 12 | A missile launcher in each shoulder with the reload tray open behind it. In fast, both away, out on the jets. |
-| **Sallyport** | Line carrier (cruiser) | 26 | Four slanted lanes launch wings to port and starboard at once. |
-| **Caracole** | Battlecruiser | 50 | A twin gun on a turntable that turns full circle, so she can run and keep firing. |
-| **Culverin** | Battleship | 52 | A slug driver along the whole keel. You aim it by turning the ship. |
-| **Girandole** | Battleship | 58 | A turning wheel of eight Dragonfire torpedoes that fires four at a time. |
-| **Triumvirate** | Battleship | 60 | Three hulls on one keel. The outer two aim for themselves and can be shot off. |
-| **Alcazar** | Fortress titan | 85 | A keep with a Fortress Shield inside a curtain wall of three sections that break away. |
+In these mods’ shared story, the League built its older midline fleet to fight the Hegemony. Then an outer patrol encountered the Threat. The member yards answered with two shipbuilding programs. To see why the League wanted a ship that could run and shoot at the same time, take the Caracole into **League 11 – No Answer**. The discovery is part of the backstory. You can find the ships before meeting the Threat yourself.
 
-### Sprite sheet
+For the full expansion, pair **Persean League Additions** with both of these optional mods. Each of the three works on its own.
 
-Every ship at game scale, then the moving parts in action, then the sections of the Triumvirate and the Alcazar on their own. Click the picture for full size.
+- **[Against the Threat](https://github.com/mordzerat/Against-the-Threat/releases)** adds 30 ships and 70 loadouts. Try a Ravelin with the Screen loadout as a point-defense escort for a slow Culverin. Aegis fits use beam-firing missiles, and ten ships offer an Overridden fit for close combat.
+- **[Navies of the Persean League](https://github.com/mordzerat/Navies-of-the-Persean-League/releases)** gives nine regional commands their own patrol names, doctrines and ship preferences. Look for Gyrfalcons at Mazalot and Culverins at Kazeron. The Alcazar stays with the federal fleet. Hail a regional patrol to ask whose colors it flies.
 
-[![Sprite sheet: the eight ships, their moving parts in action, and the separate sections of the Triumvirate and the Alcazar](docs/sprites.png)](docs/sprites.png)
-
-## Getting the ships
-
-**Markets.** Petard, Gyrfalcon, Sallyport, Caracole, Culverin, Girandole and Triumvirate turn up as ordinary stock on markets owned by the Persean League, and on no other faction's. League military markets ask for a League commission and good standing, as they do for the game's own warships. The open and black markets on League worlds do not.
-
-**Alcazar.** It is sold only on League military markets, and only while you hold a **Persean League commission** and your standing with the League is **cooperative**. Each of these markets has about a one in three chance of offering one in any month. It costs around 850,000 credits.
-
-**Blueprints.** All eight ships have an individual Midline blueprint. You can find these while exploring, as with the game's own rare ships, or take them in a raid on a League world. They are never part of a blueprint package. Once you have learned one, your colonies can build the ship without a commission.
-
-**League fleets.** The League flies all eight ships, the Alcazar least often. You can meet them in battle and recover them by the game's usual rules.
-
-Some loadouts use weapons that the League does not sell. League fleets replace these with their own.
+Together the two ship packs add **38 ships and 94 stock loadouts**. Navies draws from the ships you have enabled and uses existing patrol routes. Install each mod in its own folder and enable each separately.
 
 ## Install
 
-No other mods are required.
+1. Close Starsector and back up your saves. If you are updating, move the old `Persean League Additions` folder out of `mods` first.
+2. Download `Persean-League-Additions-0.9.8.zip` from the [releases page](https://github.com/mordzerat/Persean-League-Additions/releases). Extract it into the game’s `mods` directory. Check for `mods/Persean League Additions/mod_info.json`.
+3. Enable **Persean League Additions** in the launcher. Start a campaign, load an existing save or choose **Missions** from the main menu.
 
-1. Download `Persean-League-Additions-0.9.8.zip` from the [releases page](https://github.com/mordzerat/Persean-League-Additions/releases). With Starsector closed, extract it into the game's `mods` folder. Check that `mods/Persean League Additions/mod_info.json` exists.
-2. Enable **Persean League Additions** in the launcher and start the game.
+In an existing campaign, allow time for markets to restock and new fleets to appear. Keep the mod enabled for that save once you’ve used it. Removing it can leave ships in your fleet or other fleets without their hull data.
 
-You can add the mod to a campaign that is already running. The ships appear as markets restock. Do not remove it from a campaign that has used it, because your fleet and League fleets may contain its ships.
+The ships have loaded in the game engine, and automated tests cover the Alcazar purchase rules and blueprint drops. A full campaign playthrough covering purchase and combat is still unverified.
 
-This is an early version. The ships load in the game's engine, and the purchase rules are tested against the game's own market code, but nobody has bought and flown them through a full campaign yet. Keep a backup of your save.
+## Ships
+
+| Ship | Role | Deployment points | Flying it |
+| --- | --- | ---: | --- |
+| **Petard** | Torpedo frigate | 6 | Wait for a gap in the target’s shields. The siege torpedo flies straight and takes 80 seconds to reload. |
+| **Gyrfalcon** | Strike destroyer | 12 | Fire both shoulder launchers and use Maneuvering Jets to escape before the enemy can test your thin armor. |
+| **Sallyport** | Line carrier (cruiser) | 26 | Stay behind your escorts. Four angled launch lanes send wings to port and starboard at once. |
+| **Caracole** | Battlecruiser | 50 | Use Wheel About to open the range. The twin gun turns through 360° to keep firing as you pull away. |
+| **Culverin** | Battleship | 52 | Aim the keel-mounted slug driver by turning the whole ship. Allow 1.5 seconds for the shot to charge. |
+| **Girandole** | Battleship | 58 | The rotating magazine presents four of its eight Dragonfires at a time. Use Fast Missile Racks for a quick second salvo. |
+| **Triumvirate** | Battleship | 60 | Command the center hull while the outer two aim independently. If you lose one, turn the surviving side toward the enemy. |
+| **Alcazar** | Fortress titan | 85 | Three armed wall sections protect the keep. Raise Fortress Shield under heavy fire and lower it to shoot back. |
+
+### Sprite sheet
+
+Click for a full-size view of the ships, moving parts and breakaway sections of the Triumvirate and Alcazar. In battle, small thrusters along the flanks light up as the ships turn.
+
+[![The eight ships, their moving parts in action, and the separate sections of the Triumvirate and the Alcazar](docs/sprites.png)](docs/sprites.png)
+
+## Getting the ships
+
+**League markets** can offer any class except the Alcazar as ordinary stock. Check open and black markets on League worlds if you have no commission. Military markets require a League commission and sufficient standing for the ship you want.
+
+**To buy an Alcazar**, hold a **Persean League commission**, reach **Cooperative** standing and visit a League military market. The hull’s base value is 850,000 credits. Each eligible market has a 34% monthly chance of offering one. Revisiting in the same month gives the same result. After a sale, that market waits 90 days before it can offer another.
+
+**To build your own**, look for individual Midline blueprints while exploring or raid a League world for blueprints. All eight classes, including the Alcazar, have rare blueprints outside the standard packages. Once you learn one, your colonies can build that ship without a commission.
+
+**Recovery after battle** follows the usual rules. League fleets can field all eight classes, with the Alcazar the rarest capital. Fleet crews may replace weapons in the stock loadouts with equipment the League can supply.
 
 ## Missions
 
-Choose **Missions** in the main menu to fly any of the ships without starting a campaign.
+Choose **Missions** in the main menu to fly any of the ships without starting a campaign. Start with **One Round** to practice lining up the Petard’s torpedo, or try **Curtain Wall** to command the Alcazar without a commission.
 
 | Mission | Difficulty | Flagship | Objective |
 | --- | --- | --- | --- |
@@ -73,10 +83,12 @@ Choose **Missions** in the main menu to fly any of the ships without starting a 
 
 ## Contributing
 
-Bug reports, ideas, texts, artwork and code are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [contributor agreement](CONTRIBUTOR-AGREEMENT.md) first.
+For bug reports, balance feedback and testing instructions, see the [contribution guide](CONTRIBUTING.md). Before your first pull request, read the [contributor agreement](CONTRIBUTOR-AGREEMENT.md) and follow the signing instructions in the [contributor list](CONTRIBUTORS.md).
 
-## License
+## Credits and license
 
-Copyright (C) 2026 mordzerat. Persean League Additions is free software under the [GNU Affero General Public License, version 3](LICENSE), with an exception that allows combining it with Starsector. You may use, change and pass it on. If you give a changed version to others, you must offer them its source under the same license. [NOTICE.md](NOTICE.md) has the details.
+Copyright (C) 2026 mordzerat.
 
 Persean League Additions is an unofficial mod. Starsector and its assets belong to Fractal Softworks. The ship artwork incorporates elements from Starsector.
+
+Persean League Additions is distributed under the [GNU Affero General Public License, version 3](LICENSE). See [NOTICE.md](NOTICE.md) for the additional terms and permission to distribute the mod in combination with Starsector.
