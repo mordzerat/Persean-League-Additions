@@ -1,0 +1,53 @@
+{
+  "displayName": "Standoff",
+  "fluxCapacitors": 24,
+  "fluxVents": 45,
+  "goalVariant": true,
+  "hullId": "pl_triumvirate",
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "turretgyros",
+    "magazines",
+    "stabilizedshieldemitter"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "variantId": "pl_triumvirate_Standoff",
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "hil"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 004": "heavyac",
+        "WS 005": "heavyac"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "devastator",
+        "WS 003": "flak",
+        "WS 006": "pdburst",
+        "WS 007": "pdburst",
+        "WS 008": "pdburst"
+      }
+    }
+  ],
+  "modules": [
+    {
+      "WS 009": "pl_triumvirate_left_Standoff"
+    },
+    {
+      "WS 010": "pl_triumvirate_right_Standoff"
+    }
+  ]
+}

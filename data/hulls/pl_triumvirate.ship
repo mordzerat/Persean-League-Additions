@@ -1,0 +1,331 @@
+{
+    "bounds": [
+        205,
+        4,
+        174,
+        12,
+        167,
+        32,
+        118,
+        46,
+        94,
+        40,
+        82,
+        46,
+        53,
+        41,
+        30,
+        45,
+        27,
+        64,
+        -11,
+        64,
+        -21,
+        43,
+        -44,
+        34,
+        -58,
+        34,
+        -76,
+        44,
+        -77,
+        64,
+        -111,
+        64,
+        -112,
+        45,
+        -141,
+        48,
+        -155,
+        44,
+        -156,
+        38,
+        -175,
+        36,
+        -178,
+        20,
+        -191,
+        12,
+        -191,
+        -12,
+        -178,
+        -20,
+        -175,
+        -36,
+        -156,
+        -38,
+        -155,
+        -44,
+        -141,
+        -48,
+        -112,
+        -45,
+        -111,
+        -64,
+        -77,
+        -64,
+        -76,
+        -44,
+        -58,
+        -34,
+        -44,
+        -34,
+        -21,
+        -43,
+        -11,
+        -64,
+        27,
+        -64,
+        30,
+        -45,
+        53,
+        -41,
+        82,
+        -46,
+        94,
+        -40,
+        118,
+        -46,
+        167,
+        -32,
+        174,
+        -12,
+        205,
+        -4
+    ],
+    "builtInMods": [
+        "pl_triumvirate_hulls",
+        "pl_side_thrusters"
+    ],
+    "center": [
+        68,
+        197
+    ],
+    "collisionRadius": 219,
+    "coversColor": "",
+    "engineSlots": [
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 80,
+            "location": [
+                -184,
+                8.5
+            ],
+            "style": "MIDLINE",
+            "width": 14
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 80,
+            "location": [
+                -184,
+                -8.5
+            ],
+            "style": "MIDLINE",
+            "width": 14
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 64,
+            "location": [
+                -170,
+                29
+            ],
+            "style": "MIDLINE",
+            "width": 13
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 64,
+            "location": [
+                -170,
+                -29
+            ],
+            "style": "MIDLINE",
+            "width": 13
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                116,
+                42.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                116,
+                -42.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                105,
+                42.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                105,
+                -42.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        }
+    ],
+    "height": 407,
+    "hullId": "pl_triumvirate",
+    "hullName": "Triumvirate",
+    "hullSize": "CAPITAL_SHIP",
+    "shieldCenter": [
+        0,
+        0
+    ],
+    "shieldRadius": 211,
+    "spriteName": "graphics/ships/pl_triumvirate/pl_triumvirate.png",
+    "style": "MIDLINE",
+    "viewOffset": 0,
+    "weaponSlots": [
+        {
+            "angle": 0,
+            "arc": 280,
+            "id": "WS 001",
+            "locations": [
+                116,
+                0
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 0,
+            "arc": 240,
+            "id": "WS 002",
+            "locations": [
+                53,
+                0
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "ENERGY"
+        },
+        {
+            "angle": 180,
+            "arc": 270,
+            "id": "WS 003",
+            "locations": [
+                -94,
+                0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 0,
+            "arc": 5,
+            "id": "WS 004",
+            "locations": [
+                155,
+                17
+            ],
+            "mount": "HARDPOINT",
+            "size": "MEDIUM",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 0,
+            "arc": 5,
+            "id": "WS 005",
+            "locations": [
+                155,
+                -17
+            ],
+            "mount": "HARDPOINT",
+            "size": "MEDIUM",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 0,
+            "arc": 5,
+            "id": "WS 006",
+            "locations": [
+                175,
+                0
+            ],
+            "mount": "HARDPOINT",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": 60,
+            "arc": 170,
+            "id": "WS 007",
+            "locations": [
+                82,
+                32
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": -60,
+            "arc": 170,
+            "id": "WS 008",
+            "locations": [
+                82,
+                -32
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": 0,
+            "arc": 1,
+            "id": "WS 009",
+            "locations": [
+                -8,
+                92
+            ],
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "STATION_MODULE"
+        },
+        {
+            "angle": 0,
+            "arc": 1,
+            "id": "WS 010",
+            "locations": [
+                -8,
+                -92
+            ],
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "STATION_MODULE"
+        }
+    ],
+    "width": 136
+}

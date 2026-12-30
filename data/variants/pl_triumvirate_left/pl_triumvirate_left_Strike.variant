@@ -1,0 +1,35 @@
+{
+  "displayName": "Strike",
+  "fluxCapacitors": 2,
+  "fluxVents": 10,
+  "goalVariant": true,
+  "hullId": "pl_triumvirate_left",
+  "hullMods": [
+    "reinforcedhull",
+    "turretgyros",
+    "eccm",
+    "magazines",
+    "fluxdistributor"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "variantId": "pl_triumvirate_left_Strike",
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "dragonpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "devastator",
+        "WS 003": "flak",
+        "WS 004": "pdburst"
+      }
+    }
+  ]
+}

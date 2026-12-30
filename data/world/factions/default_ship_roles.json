@@ -1,0 +1,34 @@
+{
+  "combatSmall": {
+    "pl_petard_Breacher": 2,
+    "pl_petard_Escort": 2,
+    "pl_petard_Skirmish": 2
+  },
+  "combatMedium": {
+    "pl_gyrfalcon_Breaker": 2,
+    "pl_gyrfalcon_Hunter": 2,
+    "pl_gyrfalcon_Strike": 2
+  },
+  "carrierMedium": {
+    "pl_sallyport_Screen": 2,
+    "pl_sallyport_Strike": 2,
+    "pl_sallyport_Sweep": 2
+  },
+  "combatCapital": {
+    "pl_caracole_Harrier": 1.5,
+    "pl_caracole_Lancer": 1.5,
+    "pl_caracole_Skirmish": 1.5,
+    "pl_culverin_Artillery": 1.5,
+    "pl_culverin_Breaker": 1.5,
+    "pl_culverin_Bulwark": 1.5,
+    "pl_girandole_Barrage": 1.5,
+    "pl_girandole_Salvo": 1.5,
+    "pl_girandole_Storm": 1.5,
+    "pl_triumvirate_Line": 1.5,
+    "pl_triumvirate_Standoff": 1.5,
+    "pl_triumvirate_Strike": 1.5,
+    "pl_alcazar_Bombard": 0.5,
+    "pl_alcazar_Siege": 0.5,
+    "pl_alcazar_Storm": 0.5
+  }
+}

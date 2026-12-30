@@ -1,0 +1,99 @@
+{
+    "id": "pl_petard_torp",
+    "specClass": "missile",
+    "missileType": "ROCKET",
+    "sprite": "graphics/missiles/pl_petard_torp.png",
+    "size": [
+        40,
+        74
+    ],
+    "center": [
+        20.0,
+        37.0
+    ],
+    "collisionRadius": 41,
+    "collisionClass": "MISSILE_FF",
+    "explosionColor": [
+        255,
+        150,
+        80,
+        255
+    ],
+    "explosionRadius": 520,
+    "explosionSpec": {
+        "duration": 0.1,
+        "radius": 260,
+        "coreRadius": 110,
+        "collisionClass": "HITS_SHIPS_AND_ASTEROIDS",
+        "collisionClassByFighter": "HITS_SHIPS_AND_ASTEROIDS",
+        "particleSizeMin": 6.0,
+        "particleSizeRange": 5.0,
+        "particleDuration": 1.2,
+        "particleCount": 260,
+        "particleColor": [
+            255,
+            190,
+            130,
+            255
+        ],
+        "explosionColor": [
+            255,
+            150,
+            80,
+            255
+        ],
+        "detailedExplosionFlashColorFringe": [
+            255,
+            150,
+            80,
+            255
+        ],
+        "detailedExplosionFlashRadius": 832.0,
+        "useDetailedExplosion": true
+    },
+    "flameoutTime": 3,
+    "armingTime": 0.5,
+    "noEngineGlowTime": 0.3,
+    "fadeTime": 0.5,
+    "engineSpec": {
+        "turnAcc": 0,
+        "turnRate": 0,
+        "acc": 350,
+        "dec": 0
+    },
+    "engineSlots": [
+        {
+            "id": "ES1",
+            "loc": [
+                -36.0,
+                0
+            ],
+            "style": "CUSTOM",
+            "styleSpec": {
+                "mode": "QUAD_STRIP",
+                "engineColor": [
+                    255,
+                    170,
+                    90,
+                    255
+                ],
+                "contrailDuration": 1.8,
+                "contrailWidthMult": 1.6,
+                "contrailWidthAddedFractionAtEnd": 1.5,
+                "contrailMinSeg": 5,
+                "contrailMaxSpeedMult": 0.0,
+                "contrailAngularVelocityMult": 0.5,
+                "contrailColor": [
+                    190,
+                    150,
+                    110,
+                    70
+                ],
+                "type": "SMOKE"
+            },
+            "width": 16.0,
+            "length": 0,
+            "angle": 180.0
+        }
+    ]
+}

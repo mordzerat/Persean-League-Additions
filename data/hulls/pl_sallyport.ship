@@ -1,0 +1,484 @@
+{
+    "bounds": [
+        178,
+        20.0,
+        165,
+        20.0,
+        156,
+        89.0,
+        139,
+        113.0,
+        131,
+        113.0,
+        89,
+        77.0,
+        74,
+        92.0,
+        72,
+        111.0,
+        60,
+        119.0,
+        37,
+        117.0,
+        -14,
+        76.0,
+        -40,
+        116.0,
+        -68,
+        116.0,
+        -80,
+        108.0,
+        -94,
+        117.0,
+        -109,
+        117.0,
+        -145,
+        96.0,
+        -147,
+        45.0,
+        -157,
+        15.0,
+        -157,
+        -15.0,
+        -147,
+        -45.0,
+        -145,
+        -96.0,
+        -109,
+        -117.0,
+        -94,
+        -117.0,
+        -80,
+        -108.0,
+        -68,
+        -116.0,
+        -40,
+        -116.0,
+        -14,
+        -76.0,
+        37,
+        -117.0,
+        60,
+        -119.0,
+        72,
+        -111.0,
+        74,
+        -92.0,
+        89,
+        -77.0,
+        131,
+        -113.0,
+        139,
+        -113.0,
+        156,
+        -89.0,
+        165,
+        -20.0,
+        178,
+        -20.0
+    ],
+    "builtInMods": [
+        "pl_side_thrusters"
+    ],
+    "center": [
+        122.0,
+        163
+    ],
+    "collisionRadius": 194,
+    "coversColor": "",
+    "engineSlots": [
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 56,
+            "location": [
+                -154,
+                11.0
+            ],
+            "style": "MIDLINE",
+            "width": 13
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 56,
+            "location": [
+                -154,
+                -10.0
+            ],
+            "style": "MIDLINE",
+            "width": 13
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 56,
+            "location": [
+                -148,
+                37.5
+            ],
+            "style": "MIDLINE",
+            "width": 13
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 56,
+            "location": [
+                -148,
+                -36.5
+            ],
+            "style": "MIDLINE",
+            "width": 13
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 56,
+            "location": [
+                -141,
+                66.0
+            ],
+            "style": "MIDLINE",
+            "width": 8
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 56,
+            "location": [
+                -141,
+                -65.0
+            ],
+            "style": "MIDLINE",
+            "width": 8
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 56,
+            "location": [
+                -142,
+                76.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 56,
+            "location": [
+                -142,
+                -75.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 56,
+            "location": [
+                -143,
+                90.5
+            ],
+            "style": "MIDLINE",
+            "width": 10
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 56,
+            "location": [
+                -143,
+                -89.5
+            ],
+            "style": "MIDLINE",
+            "width": 10
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                170.5,
+                20.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                170.5,
+                -20.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -96,
+                113.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -96,
+                -113.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -107,
+                113.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -107,
+                -113.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        }
+    ],
+    "height": 345,
+    "hullId": "pl_sallyport",
+    "hullName": "Sallyport",
+    "hullSize": "CRUISER",
+    "shieldCenter": [
+        0,
+        0
+    ],
+    "shieldRadius": 186,
+    "spriteName": "graphics/ships/pl_sallyport/pl_sallyport.png",
+    "style": "MIDLINE",
+    "viewOffset": 0,
+    "weaponSlots": [
+        {
+            "angle": 0,
+            "arc": 270,
+            "id": "WS 001",
+            "locations": [
+                104,
+                0.0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 0,
+            "arc": 240,
+            "id": "WS 002",
+            "locations": [
+                50,
+                0.0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 180,
+            "arc": 270,
+            "id": "WS 003",
+            "locations": [
+                -79,
+                0.0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 30,
+            "arc": 200,
+            "id": "WS 004",
+            "locations": [
+                121,
+                72.0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": -30,
+            "arc": 200,
+            "id": "WS 005",
+            "locations": [
+                121,
+                -72.0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 80,
+            "arc": 200,
+            "id": "WS 006",
+            "locations": [
+                -56,
+                98.0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": -80,
+            "arc": 200,
+            "id": "WS 007",
+            "locations": [
+                -56,
+                -98.0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": 45,
+            "arc": 5,
+            "id": "BAY 1",
+            "locations": [
+                33.2,
+                39.2,
+                23.3,
+                29.3,
+                13.4,
+                19.4
+            ],
+            "mount": "HIDDEN",
+            "size": "LARGE",
+            "type": "LAUNCH_BAY"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "LANE 1",
+            "locations": [
+                44.0,
+                65.5
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "DECORATIVE"
+        },
+        {
+            "angle": -45,
+            "arc": 5,
+            "id": "BAY 2",
+            "locations": [
+                33.2,
+                -39.2,
+                23.3,
+                -29.3,
+                13.4,
+                -19.4
+            ],
+            "mount": "HIDDEN",
+            "size": "LARGE",
+            "type": "LAUNCH_BAY"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "LANE 2",
+            "locations": [
+                44.0,
+                -65.5
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "DECORATIVE"
+        },
+        {
+            "angle": 45,
+            "arc": 5,
+            "id": "BAY 3",
+            "locations": [
+                -67.8,
+                39.2,
+                -77.7,
+                29.3,
+                -87.6,
+                19.4
+            ],
+            "mount": "HIDDEN",
+            "size": "LARGE",
+            "type": "LAUNCH_BAY"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "LANE 3",
+            "locations": [
+                -47.5,
+                66.0
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "DECORATIVE"
+        },
+        {
+            "angle": -45,
+            "arc": 5,
+            "id": "BAY 4",
+            "locations": [
+                -67.8,
+                -39.2,
+                -77.7,
+                -29.3,
+                -87.6,
+                -19.4
+            ],
+            "mount": "HIDDEN",
+            "size": "LARGE",
+            "type": "LAUNCH_BAY"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "LANE 4",
+            "locations": [
+                -47.5,
+                -66.0
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "DECORATIVE"
+        }
+    ],
+    "width": 244,
+    "builtInWeapons": {
+        "LANE 1": "pl_sallyport_lane1",
+        "LANE 2": "pl_sallyport_lane2",
+        "LANE 3": "pl_sallyport_lane3",
+        "LANE 4": "pl_sallyport_lane4"
+    }
+}

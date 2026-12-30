@@ -1,0 +1,66 @@
+{
+  "displayName": "Bombard",
+  "fluxCapacitors": 4,
+  "fluxVents": 50,
+  "goalVariant": true,
+  "hullId": "pl_alcazar",
+  "hullMods": [
+    "targetingunit",
+    "hardenedshieldemitter",
+    "magazines",
+    "turretgyros",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "variantId": "pl_alcazar_Bombard",
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "gauss"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "hil",
+        "WS 003": "hil"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 004": "heavyac",
+        "WS 005": "heavyac"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 006": "heavyburst",
+        "WS 007": "pdburst",
+        "WS 008": "pdburst",
+        "WS 009": "pdburst",
+        "WS 010": "pdburst",
+        "WS 011": "vulcan",
+        "WS 012": "vulcan"
+      }
+    }
+  ],
+  "modules": [
+    {
+      "WS 013": "pl_alcazar_bow_Bombard"
+    },
+    {
+      "WS 014": "pl_alcazar_left_Bombard"
+    },
+    {
+      "WS 015": "pl_alcazar_right_Bombard"
+    }
+  ]
+}

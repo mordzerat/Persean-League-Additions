@@ -1,0 +1,32 @@
+{
+  "displayName": "Storm",
+  "fluxCapacitors": 7,
+  "fluxVents": 10,
+  "goalVariant": true,
+  "hullId": "pl_alcazar_bow",
+  "hullMods": [
+    "reinforcedhull",
+    "turretgyros",
+    "magazines"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "variantId": "pl_alcazar_bow_Storm",
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "gauss"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "vulcan",
+        "WS 003": "vulcan"
+      }
+    }
+  ]
+}

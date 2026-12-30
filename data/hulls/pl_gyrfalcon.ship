@@ -1,0 +1,268 @@
+{
+    "bounds": [
+        95,
+        3.0,
+        55,
+        22.0,
+        50,
+        46.0,
+        29,
+        46.0,
+        4,
+        56.0,
+        -16,
+        51.0,
+        -34,
+        63.0,
+        -69,
+        67.0,
+        -70,
+        18.0,
+        -75,
+        17.0,
+        -78,
+        1.0,
+        -78,
+        -1.0,
+        -75,
+        -17.0,
+        -70,
+        -18.0,
+        -69,
+        -67.0,
+        -34,
+        -63.0,
+        -16,
+        -51.0,
+        4,
+        -56.0,
+        29,
+        -46.0,
+        50,
+        -46.0,
+        55,
+        -22.0,
+        95,
+        -3.0
+    ],
+    "builtInMods": [
+        "pl_side_thrusters"
+    ],
+    "center": [
+        71.0,
+        84
+    ],
+    "collisionRadius": 110,
+    "coversColor": "",
+    "engineSlots": [
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 50,
+            "location": [
+                -75,
+                10.0
+            ],
+            "style": "MIDLINE",
+            "width": 14
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 50,
+            "location": [
+                -75,
+                -10.0
+            ],
+            "style": "MIDLINE",
+            "width": 14
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 50,
+            "location": [
+                -67,
+                29.0
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 50,
+            "location": [
+                -67,
+                -29.0
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 50,
+            "location": [
+                -66,
+                41.0
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 50,
+            "location": [
+                -66,
+                -41.0
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 18,
+            "location": [
+                53,
+                20.3
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 18,
+            "location": [
+                53,
+                -20.3
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 18,
+            "location": [
+                -42,
+                62.1
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 18,
+            "location": [
+                -42,
+                -62.1
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        }
+    ],
+    "height": 184,
+    "hullId": "pl_gyrfalcon",
+    "hullName": "Gyrfalcon",
+    "hullSize": "DESTROYER",
+    "shieldCenter": [
+        0,
+        0
+    ],
+    "shieldRadius": 102,
+    "spriteName": "graphics/ships/pl_gyrfalcon/pl_gyrfalcon.png",
+    "style": "MIDLINE",
+    "viewOffset": 0,
+    "weaponSlots": [
+        {
+            "angle": 0,
+            "arc": 240,
+            "id": "WS 001",
+            "locations": [
+                59,
+                0.0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 0,
+            "arc": 10,
+            "id": "WS 002",
+            "locations": [
+                36,
+                33.0
+            ],
+            "mount": "HARDPOINT",
+            "size": "MEDIUM",
+            "type": "MISSILE"
+        },
+        {
+            "angle": 0,
+            "arc": 10,
+            "id": "WS 003",
+            "locations": [
+                36,
+                -33.0
+            ],
+            "mount": "HARDPOINT",
+            "size": "MEDIUM",
+            "type": "MISSILE"
+        },
+        {
+            "angle": 50,
+            "arc": 200,
+            "id": "WS 004",
+            "locations": [
+                -1,
+                46.0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": -50,
+            "arc": 200,
+            "id": "WS 005",
+            "locations": [
+                -1,
+                -46.0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": 130,
+            "arc": 200,
+            "id": "WS 006",
+            "locations": [
+                -34,
+                37.0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": -130,
+            "arc": 200,
+            "id": "WS 007",
+            "locations": [
+                -34,
+                -37.0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        }
+    ],
+    "width": 142
+}

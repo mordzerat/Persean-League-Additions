@@ -1,0 +1,17 @@
+{
+  "knownShips": {
+    "hulls": [
+      "pl_petard",
+      "pl_gyrfalcon",
+      "pl_sallyport",
+      "pl_caracole",
+      "pl_culverin",
+      "pl_girandole",
+      "pl_triumvirate",
+      "pl_alcazar"
+    ]
+  },
+  "shipSellFrequency": {
+    "pl_sallyport": 100
+  }
+}

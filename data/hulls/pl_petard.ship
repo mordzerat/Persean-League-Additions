@@ -1,0 +1,198 @@
+{
+    "bounds": [
+        60,
+        32.0,
+        43,
+        43.0,
+        16,
+        40.0,
+        -6,
+        48.0,
+        -30,
+        48.0,
+        -44,
+        39.0,
+        -51,
+        2.0,
+        -51,
+        -2.0,
+        -44,
+        -39.0,
+        -30,
+        -48.0,
+        -6,
+        -48.0,
+        16,
+        -40.0,
+        43,
+        -43.0,
+        60,
+        -32.0
+    ],
+    "builtInMods": [
+        "pl_side_thrusters"
+    ],
+    "center": [
+        52.0,
+        57
+    ],
+    "collisionRadius": 82,
+    "coversColor": "",
+    "engineSlots": [
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 44,
+            "location": [
+                -47,
+                10.0
+            ],
+            "style": "MIDLINE",
+            "width": 14
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 44,
+            "location": [
+                -47,
+                -10.0
+            ],
+            "style": "MIDLINE",
+            "width": 14
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 44,
+            "location": [
+                -42,
+                31.0
+            ],
+            "style": "MIDLINE",
+            "width": 14
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 44,
+            "location": [
+                -42,
+                -31.0
+            ],
+            "style": "MIDLINE",
+            "width": 14
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 18,
+            "location": [
+                22,
+                41.5
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 18,
+            "location": [
+                22,
+                -41.5
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 18,
+            "location": [
+                -29,
+                45.5
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 18,
+            "location": [
+                -29,
+                -45.5
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        }
+    ],
+    "height": 131,
+    "hullId": "pl_petard",
+    "hullName": "Petard",
+    "hullSize": "FRIGATE",
+    "shieldCenter": [
+        0,
+        0
+    ],
+    "shieldRadius": 74,
+    "spriteName": "graphics/ships/pl_petard/pl_petard.png",
+    "style": "MIDLINE",
+    "viewOffset": 0,
+    "weaponSlots": [
+        {
+            "angle": 0,
+            "arc": 5,
+            "id": "WS 001",
+            "locations": [
+                33.0,
+                0
+            ],
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "BUILT_IN"
+        },
+        {
+            "angle": 20,
+            "arc": 200,
+            "id": "WS 002",
+            "locations": [
+                43,
+                30.0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": -20,
+            "arc": 200,
+            "id": "WS 003",
+            "locations": [
+                43,
+                -30.0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "CRADLE",
+            "locations": [
+                8.5,
+                0
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "DECORATIVE"
+        }
+    ],
+    "width": 104,
+    "builtInWeapons": {
+        "WS 001": "pl_petard_torpedo",
+        "CRADLE": "pl_petard_cradle"
+    }
+}

@@ -1,0 +1,459 @@
+{
+    "bounds": [
+        128,
+        91.0,
+        116,
+        105.0,
+        115,
+        118.0,
+        77,
+        123.0,
+        69,
+        113.0,
+        67,
+        126.0,
+        34,
+        135.0,
+        -38,
+        130.0,
+        -50,
+        126.0,
+        -51,
+        111.0,
+        -54,
+        116.0,
+        -82,
+        109.0,
+        -101,
+        114.0,
+        -109,
+        106.0,
+        -141,
+        113.0,
+        -147,
+        77.0,
+        -154,
+        68.0,
+        -173,
+        65.0,
+        -192,
+        1.0,
+        -192,
+        -1.0,
+        -173,
+        -65.0,
+        -154,
+        -68.0,
+        -147,
+        -77.0,
+        -141,
+        -113.0,
+        -109,
+        -106.0,
+        -101,
+        -114.0,
+        -82,
+        -109.0,
+        -54,
+        -116.0,
+        -51,
+        -111.0,
+        -50,
+        -126.0,
+        -38,
+        -130.0,
+        34,
+        -135.0,
+        67,
+        -126.0,
+        69,
+        -113.0,
+        77,
+        -123.0,
+        115,
+        -118.0,
+        116,
+        -105.0,
+        128,
+        -91.0
+    ],
+    "builtInMods": [],
+    "center": [
+        138.0,
+        195
+    ],
+    "collisionRadius": 206,
+    "coversColor": "",
+    "engineSlots": [
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 96,
+            "location": [
+                -183,
+                13
+            ],
+            "style": "MIDLINE",
+            "width": 14
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 96,
+            "location": [
+                -183,
+                -13
+            ],
+            "style": "MIDLINE",
+            "width": 14
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 78,
+            "location": [
+                -177,
+                38
+            ],
+            "style": "MIDLINE",
+            "width": 13
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 78,
+            "location": [
+                -177,
+                -38
+            ],
+            "style": "MIDLINE",
+            "width": 13
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 64,
+            "location": [
+                -166,
+                60
+            ],
+            "style": "MIDLINE",
+            "width": 11
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 64,
+            "location": [
+                -166,
+                -60
+            ],
+            "style": "MIDLINE",
+            "width": 11
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 40,
+            "location": [
+                -142,
+                78
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 40,
+            "location": [
+                -142,
+                -78
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 40,
+            "location": [
+                -143,
+                88
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 40,
+            "location": [
+                -143,
+                -88
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 40,
+            "location": [
+                -144,
+                98
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 40,
+            "location": [
+                -144,
+                -98
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                110,
+                115.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                110,
+                -115.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                99.5,
+                120
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                99.5,
+                -120
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -89,
+                111
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -89,
+                -111
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -99.5,
+                111
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -99.5,
+                -111
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        }
+    ],
+    "height": 326,
+    "hullId": "pl_caracole",
+    "hullName": "Caracole",
+    "hullSize": "CAPITAL_SHIP",
+    "shieldCenter": [
+        0,
+        0
+    ],
+    "shieldRadius": 198,
+    "spriteName": "graphics/ships/pl_caracole/pl_caracole.png",
+    "style": "MIDLINE",
+    "viewOffset": 0,
+    "weaponSlots": [
+        {
+            "angle": 0,
+            "arc": 360,
+            "id": "WS 001",
+            "locations": [
+                10,
+                0
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "BUILT_IN"
+        },
+        {
+            "angle": 20,
+            "arc": 210,
+            "id": "WS 002",
+            "locations": [
+                18,
+                99
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": -20,
+            "arc": 210,
+            "id": "WS 003",
+            "locations": [
+                18,
+                -99
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 10,
+            "arc": 90,
+            "id": "WS 004",
+            "locations": [
+                94,
+                83
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "MISSILE"
+        },
+        {
+            "angle": -10,
+            "arc": 90,
+            "id": "WS 005",
+            "locations": [
+                94,
+                -83
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "MISSILE"
+        },
+        {
+            "angle": 90,
+            "arc": 220,
+            "id": "WS 006",
+            "locations": [
+                -68,
+                77
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "HYBRID"
+        },
+        {
+            "angle": -90,
+            "arc": 220,
+            "id": "WS 007",
+            "locations": [
+                -68,
+                -77
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 40,
+            "arc": 170,
+            "id": "WS 008",
+            "locations": [
+                86,
+                27
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": -40,
+            "arc": 170,
+            "id": "WS 009",
+            "locations": [
+                86,
+                -27
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": 140,
+            "arc": 200,
+            "id": "WS 010",
+            "locations": [
+                -109,
+                68.5
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": -140,
+            "arc": 200,
+            "id": "WS 011",
+            "locations": [
+                -109,
+                -68.5
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        }
+    ],
+    "width": 276,
+    "builtInWeapons": {
+        "WS 001": "pl_caracole_gun"
+    }
+}

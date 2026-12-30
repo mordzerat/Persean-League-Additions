@@ -1,0 +1,41 @@
+{
+  "displayName": "Standoff",
+  "fluxCapacitors": 2,
+  "fluxVents": 10,
+  "goalVariant": true,
+  "hullId": "pl_triumvirate_right",
+  "hullMods": [
+    "reinforcedhull",
+    "turretgyros",
+    "eccm",
+    "magazines",
+    "fluxdistributor"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "variantId": "pl_triumvirate_right_Standoff",
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "gauss"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "hydra"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "flak",
+        "WS 004": "pdburst"
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+    "bounds": [
+        125,
+        15,
+        65,
+        28,
+        -115,
+        29,
+        -129,
+        19,
+        -148,
+        17,
+        -154,
+        -5,
+        -154,
+        -15,
+        -124,
+        -16,
+        -101,
+        -30,
+        -42,
+        -23,
+        -4,
+        -30,
+        68,
+        -27,
+        102,
+        -22,
+        105,
+        10,
+        125,
+        14
+    ],
+    "builtInMods": [
+        "reduced_explosion",
+        "always_detaches",
+        "pl_triumvirate_link",
+        "pl_side_thrusters"
+    ],
+    "center": [
+        32,
+        157
+    ],
+    "collisionRadius": 169,
+    "coversColor": "",
+    "engineSlots": [
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 56,
+            "location": [
+                -143,
+                9.5
+            ],
+            "style": "MIDLINE",
+            "width": 12
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 56,
+            "location": [
+                -148,
+                -8.5
+            ],
+            "style": "MIDLINE",
+            "width": 12
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -102,
+                25.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -113,
+                25.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        }
+    ],
+    "height": 284,
+    "hullId": "pl_triumvirate_left",
+    "hullName": "Triumvirate Port Hull",
+    "hullSize": "FRIGATE",
+    "shieldCenter": [
+        0,
+        0
+    ],
+    "shieldRadius": 161,
+    "spriteName": "graphics/ships/pl_triumvirate_left/pl_triumvirate_left.png",
+    "style": "MIDLINE",
+    "viewOffset": 0,
+    "weaponSlots": [
+        {
+            "angle": 45,
+            "arc": 200,
+            "id": "WS 001",
+            "locations": [
+                28,
+                -1
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 0,
+            "arc": 5,
+            "id": "WS 002",
+            "locations": [
+                84,
+                -4
+            ],
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "MISSILE"
+        },
+        {
+            "angle": 90,
+            "arc": 220,
+            "id": "WS 003",
+            "locations": [
+                -48,
+                0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 90,
+            "arc": 200,
+            "id": "WS 004",
+            "locations": [
+                -18,
+                10
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        }
+    ],
+    "width": 64
+}

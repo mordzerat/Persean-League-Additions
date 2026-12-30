@@ -1,0 +1,63 @@
+{
+    "id": "pl_girandole_launcher",
+    "specClass": "projectile",
+    "type": "MISSILE",
+    "size": "LARGE",
+    "turretSprite": "",
+    "hardpointSprite": "",
+    "turretOffsets": [
+        51.7,
+        -21.4,
+        51.7,
+        21.4,
+        21.4,
+        -51.7,
+        21.4,
+        51.7
+    ],
+    "hardpointOffsets": [
+        51.7,
+        -21.4,
+        51.7,
+        21.4,
+        21.4,
+        -51.7,
+        21.4,
+        51.7
+    ],
+    "turretAngleOffsets": [
+        -22.5,
+        22.5,
+        -67.5,
+        67.5
+    ],
+    "hardpointAngleOffsets": [
+        -22.5,
+        22.5,
+        -67.5,
+        67.5
+    ],
+    "barrelMode": "ALTERNATING",
+    "animationType": "SMOKE",
+    "interruptibleBurst": false,
+    "displayArcRadius": 600,
+    "smokeSpec": {
+        "particleSizeMin": 20.0,
+        "particleSizeRange": 24.0,
+        "cloudParticleCount": 8,
+        "cloudDuration": 1.6,
+        "cloudRadius": 14.0,
+        "blowbackParticleCount": 6,
+        "blowbackDuration": 1.6,
+        "blowbackLength": 40.0,
+        "blowbackSpread": 16.0,
+        "particleColor": [
+            130,
+            125,
+            115,
+            170
+        ]
+    },
+    "projectileSpecId": "dragon",
+    "fireSoundTwo": "dragonfire_fire"
+}

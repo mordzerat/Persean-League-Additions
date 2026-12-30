@@ -1,0 +1,487 @@
+{
+    "bounds": [
+        217,
+        10,
+        199,
+        11,
+        194,
+        32,
+        183,
+        36,
+        60,
+        63,
+        -52,
+        108,
+        -68,
+        106,
+        -73,
+        89,
+        -79,
+        89,
+        -84,
+        108,
+        -96,
+        115,
+        -119,
+        112,
+        -136,
+        119,
+        -158,
+        119,
+        -173,
+        111,
+        -174,
+        38,
+        -185,
+        12,
+        -185,
+        -12,
+        -174,
+        -38,
+        -173,
+        -111,
+        -158,
+        -119,
+        -136,
+        -119,
+        -119,
+        -112,
+        -96,
+        -115,
+        -84,
+        -108,
+        -79,
+        -89,
+        -73,
+        -89,
+        -68,
+        -106,
+        -52,
+        -108,
+        60,
+        -63,
+        183,
+        -36,
+        194,
+        -32,
+        199,
+        -11,
+        217,
+        -10
+    ],
+    "builtInMods": [
+        "pl_side_thrusters"
+    ],
+    "center": [
+        122,
+        191
+    ],
+    "collisionRadius": 231,
+    "coversColor": "",
+    "engineSlots": [
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 80,
+            "location": [
+                -178,
+                8
+            ],
+            "style": "MIDLINE",
+            "width": 14
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 80,
+            "location": [
+                -178,
+                -8
+            ],
+            "style": "MIDLINE",
+            "width": 14
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 64,
+            "location": [
+                -172,
+                29.5
+            ],
+            "style": "MIDLINE",
+            "width": 13
+        },
+        {
+            "angle": 180,
+            "contrailSize": 64,
+            "length": 64,
+            "location": [
+                -172,
+                -29.5
+            ],
+            "style": "MIDLINE",
+            "width": 13
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 44,
+            "location": [
+                -164,
+                48
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 44,
+            "location": [
+                -164,
+                -48
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 44,
+            "location": [
+                -164,
+                56
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 44,
+            "location": [
+                -164,
+                -56
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 44,
+            "location": [
+                -164,
+                64.5
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 44,
+            "location": [
+                -164,
+                -64.5
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 44,
+            "location": [
+                -164,
+                75
+            ],
+            "style": "MIDLINE",
+            "width": 8
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 44,
+            "location": [
+                -164,
+                -75
+            ],
+            "style": "MIDLINE",
+            "width": 8
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 44,
+            "location": [
+                -164,
+                89
+            ],
+            "style": "MIDLINE",
+            "width": 8
+        },
+        {
+            "angle": 180,
+            "contrailSize": 128,
+            "length": 44,
+            "location": [
+                -164,
+                -89
+            ],
+            "style": "MIDLINE",
+            "width": 8
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                68,
+                60.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                68,
+                -60.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                57,
+                60.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                57,
+                -60.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -101,
+                112.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -101,
+                -112.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -112,
+                112.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 26,
+            "location": [
+                -112,
+                -112.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        }
+    ],
+    "height": 413,
+    "hullId": "pl_culverin",
+    "hullName": "Culverin",
+    "hullSize": "CAPITAL_SHIP",
+    "shieldCenter": [
+        0,
+        0
+    ],
+    "shieldRadius": 223,
+    "spriteName": "graphics/ships/pl_culverin/pl_culverin.png",
+    "style": "MIDLINE",
+    "viewOffset": 0,
+    "weaponSlots": [
+        {
+            "angle": 0,
+            "arc": 3,
+            "id": "WS 001",
+            "locations": [
+                75,
+                0
+            ],
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "BUILT_IN"
+        },
+        {
+            "angle": 45,
+            "arc": 150,
+            "id": "WS 002",
+            "locations": [
+                -15,
+                63
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": -45,
+            "arc": 150,
+            "id": "WS 003",
+            "locations": [
+                -15,
+                -63
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 25,
+            "arc": 150,
+            "id": "WS 004",
+            "locations": [
+                75,
+                39
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "HYBRID"
+        },
+        {
+            "angle": -25,
+            "arc": 150,
+            "id": "WS 005",
+            "locations": [
+                75,
+                -39
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "HYBRID"
+        },
+        {
+            "angle": 110,
+            "arc": 180,
+            "id": "WS 006",
+            "locations": [
+                -104,
+                82
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": -110,
+            "arc": 180,
+            "id": "WS 007",
+            "locations": [
+                -104,
+                -82
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 35,
+            "arc": 170,
+            "id": "WS 008",
+            "locations": [
+                133,
+                31
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": -35,
+            "arc": 170,
+            "id": "WS 009",
+            "locations": [
+                133,
+                -31
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": 100,
+            "arc": 170,
+            "id": "WS 010",
+            "locations": [
+                -53,
+                52
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": -100,
+            "arc": 170,
+            "id": "WS 011",
+            "locations": [
+                -53,
+                -52
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": 180,
+            "arc": 220,
+            "id": "WS 012",
+            "locations": [
+                -110,
+                0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        }
+    ],
+    "width": 244,
+    "builtInWeapons": {
+        "WS 001": "pl_culverin_keelgun"
+    }
+}

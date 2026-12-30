@@ -1,0 +1,23 @@
+{
+    "id": "pl_wheelabout",
+    "type": "ENGINE_MOD",
+    "aiType": "CUSTOM",
+    "aiScript": "data.scripts.shipsystems.WheelAboutAI",
+    "statsScript": "data.scripts.shipsystems.WheelAboutStats",
+    "runScriptWhileIdle": true,
+    "engineGlowLengthMult": 1.6,
+    "engineGlowWidthMult": 1.1,
+    "engineGlowGlowMult": 1.5,
+    "flameoutOnImpactChance": 0,
+    "clampTurnRateAfter": true,
+    "clampMaxSpeedAfter": false,
+    "useSound": "system_burn_drive_activate",
+    "loopSound": "system_burn_drive_loop",
+    "deactivateSound": "system_burn_drive_deactivate",
+    "outOfUsesSound": "engine_disabled",
+    "aiHints": {
+        "activeSpeedIncrease": 75,
+        "burstMovementPotential": 0,
+        "averageSpeedIncrease": 20
+    }
+}

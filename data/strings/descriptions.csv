@@ -1,0 +1,51 @@
+id,type,text1,text2,text3,text4,text5,notes
+pl_petard,SHIP,"Every navy in the Sector owns more torpedoes than captains willing to deliver them. The Petard was drawn up to correct the shortage. She is an open cradle with engines behind it, a pair of light guns to either side, and one siege warhead held between the clamps.
+
+The class exists because League dues are paid in warships. Kazeron can settle its share in cruisers. Madeira and Laicaille cannot, and for the price of one cruiser a small polity can send a whole flight of Petards that a battleship is obliged to take seriously. The Fleet Armamentarium approved the design in a single afternoon, which remains a record.
+
+A petard was once a charge that an engineer carried up to the gate by hand. The crews know the rest of the saying and stencil it inside the airlock. The spare round takes eighty seconds to walk forward into the cradle, and Academy instructors are clear that these are to be spent running away.",,,,,
+pl_gyrfalcon,SHIP,"Falconers once kept the gyrfalcon for kings. The budget committee has asked more than once which king approved this one. She does the work of a Falcon for the price of a destroyer: in fast, both launchers empty, and out again on the jets before the target has finished turning.
+
+Each shoulder holds a missile launcher in its leading edge, with the reload tray open behind it. The trays were supposed to have covers. Loaders on the first hull took them off to save eleven seconds, the captain declined to notice, and the yard at Mazalot stopped fitting them.
+
+There is a price for all this. Her plate is thin, and between salvos the gun in her bow is the only heavy weapon aboard. Captains who stay to admire the result are usually relieved of command, in many cases by the enemy.",,,,,
+pl_sallyport,SHIP,"Four launch lanes run slantwise through the flanks of the Sallyport, two to a side. Her wings leave to port and starboard together and close on a target from both directions, so an enemy who turns to meet one half of the strike shows its engines to the other.
+
+Several members of the design board had flown for Mayasura, and all of them had been caught on deck at least once. Their first requirement was that no single hit should be able to close every lane. Their second was a reserve of pilots strapped in and waiting. The yards at Laicaille Habitat asked for a third requirement, namely a budget, and were told that it would follow.
+
+The lanes light up as the catapults fire, so anyone in range can count the wings as they come out. An early report listed this as a defect. The reply from Fleet Command is still pinned up in most Sallyport ready rooms: ""Let them count.""",,,,,
+pl_caracole,SHIP,"A caracole is an old cavalry drill: ride up, fire, wheel away, reload. Her gun stands on a turntable amidships and can be laid on any bearing, so the Caracole does not have to face what she is shooting at. When an enemy comes too close, thrusters on both flanks swing her round and the main drives carry her off, while the gun keeps firing over the stern.
+
+The request came from captains of the outer patrols, who had met ships that did not answer hails and did not break off. Their reports are sealed. The requirement that came out of them was not: something that can hurt a larger fleet and still be there the next day. The Mazalot delegation asked whether running away was now League doctrine. The Fleet Armamentarium replied that it was, provided the gun was loaded.
+
+She pays for it in plate. Her armor is thin for a ship this size, she carries few other guns, and her shield covers only half of her at a time.",,,,,
+pl_culverin,SHIP,"Gens Hannan paid for the gun first. The slug driver was ordered as a fixed battery to guard the approaches to Kazeron, and it was finished, proofed and invoiced before the station it was meant for vanished from the League budget. The Culverin is the battleship that was built around the gun so that nobody would have to return the money.
+
+The breech sits ahead of the bridge and the muzzle opens at the bow. The rails are left uncovered along the way because Kazeron's heavy alloys wear quickly at this scale, and a crew can change out a worn segment without opening the hull. Nothing about the weapon can be trained. The captain aims it by turning the ship.
+
+Admirers point out that a Culverin can strike most battleships before they can answer. Escort commanders point out that she turns slowly, has little to defend her stern, and will be calling them by name shortly afterward.",,,,,
+pl_girandole,SHIP,"The wheel at the heart of the Girandole carries eight Dragonfire torpedoes in eight cells. Four fire together, the wheel swings half way round to present the other four, and the loaders fill the empty side while it is turned away from the enemy.
+
+The idea came from Altair Exotech, in a study filed alongside the plans of the Pegasus. The Domain Armada turned it down on the grounds that one cell cooking off would take the other seven with it. Kazeron's engineers left the frame around the wheel open, so that a burning cell vents into space instead of into the ship. The report calls the remaining risk acceptable. The crews of the adjoining compartments receive a supplement to their pay.
+
+A girandole is a firework that spins as it burns. The name was chosen by popular vote on Fikenhild, after the King of Westernesse put up part of the money and asked for something worth broadcasting. The launch trials drew the largest audience of the cycle.",,,,,
+pl_triumvirate,SHIP,"According to the official history, the name honors the concord between the worlds of the League. The yards tell it differently. The three great gens of Kazeron each held a share in the project, and none of them would let another build the whole ship.
+
+Gens Hannan took the keel, with the bridge, the shield and the main drives. Gens Kato took the port hull. Gens Yaribay, which owns little of the Kazeron yards, had the starboard hull built under contract at Laicaille. No one would agree to put their guns behind someone else's armor, so the outer hulls stand off on open pylons, each with its own flux grid, gun crews and set of accounts. The fleet then discovered that the arrangement gave the ship magnificent firing arcs, and the Council announced that this had been the intention.
+
+Sever the pylons and an outer hull drifts away with everything aboard while the rest of the ship fights on. Triumvirates have come home on one hull. The suits over who should pay for the other two are still before the courts.",,,,,
+pl_alcazar,SHIP,"The Alcazar is a battleship inside a fortress. A curtain wall in three sections stands off from the keep across an open moat, and it carries most of the heavy guns. Whatever gets past the shield must go through the wall, and when a section is lost the couplings part and the keep fights on without it.
+
+The Fortress Shield at the center follows a pattern otherwise seen on the Paragon. Gens Yaribay arranged the purchase of the emitters and has never said from whom. The question has been raised in Council, where it was ruled out of order.
+
+A ship like this, parked above a world's orbital works, wins any argument with that world. For that reason every Alcazar in League service sails under the seal of the whole Council, and no gens may own one, least of all Gens Hannan. Private sale took most of a cycle in session to settle. The hull is sold only to captains who hold a League commission: outsiders with no seat in the chamber, on a contract that can be withdrawn. It is considered poor manners to observe that the members trust a hired captain further than they trust each other.",,,,,
+pl_triumvirate_left,SHIP,"The port hull of a Triumvirate, built by Gens Kato. It has its own guns, armor and flux grid, and it can be shot off. The builder's plate is noticeably larger than the one on the center hull.",,,,,
+pl_triumvirate_right,SHIP,"The starboard hull of a Triumvirate, built at Laicaille for Gens Yaribay. It has its own guns, armor and flux grid, and it can be shot off. Its crew insists that it handles better than the port hull. It is the same hull.",,,,,
+pl_alcazar_bow,SHIP,"The bow section of an Alcazar's curtain wall. It has the thickest plating outside the keep, guns of its own and a separate flux grid. It meets the enemy first and is usually the first to go.",,,,,
+pl_alcazar_left,SHIP,"The port section of an Alcazar's curtain wall. It has its own guns, armor and flux grid, and it carries part of the ship's drives. Losing it leaves the keep slower as well as exposed.",,,,,
+pl_alcazar_right,SHIP,"The starboard section of an Alcazar's curtain wall. It has its own guns, armor and flux grid, and it carries part of the ship's drives. A gated bridge across the moat is the only way aboard while under way.",,,,,
+pl_culverin_keelgun,WEAPON,"A slug driver nearly as long as the ship that carries it, first ordered as a fixed battery for the defense of Kazeron. The rails run open along the bow so that the crew can change out a worn segment without opening the hull. It cannot be removed, and it cannot be aimed except by turning the ship.",,,,,
+pl_caracole_gun,WEAPON,"Two long barrels on a turntable that takes up the middle of the ship. The port barrel loads kinetic shells and the starboard barrel high explosive, and they fire as a pair. The mount turns full circle and cannot be removed.",,,,,
+pl_wheelabout,SHIP_SYSTEM,"Side thrusters swing the ship round in a couple of seconds, then the main drives burn hard. Turrets turn faster for as long as it lasts, but the turntable falls behind in a hard turn and needs a moment to catch up.",Movement,"Turns the ship fast, then runs.",,,
+pl_petard_torpedo,WEAPON,"A siege warhead with a motor on the end. It has no guidance worth the name. At the range where a Petard lets go, it does not need much.",,,,,
+pl_girandole_launcher,WEAPON,"A revolving magazine with eight cells for Dragonfire torpedoes, built into the hull on an open frame so that a cell which cooks off vents outward. It cannot be removed.",,,,,

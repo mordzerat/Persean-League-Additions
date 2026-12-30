@@ -1,0 +1,14 @@
+/release/*.zip
+/.idea/
+*.iml
+*.class
+/release/*.zip.sha256
+/.vscode/
+/.env
+/.env.*
+/saves/
+/screenshots/
+/logs/
+*.log
+Thumbs.db
+.DS_Store

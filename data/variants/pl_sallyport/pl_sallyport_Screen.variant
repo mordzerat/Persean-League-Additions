@@ -1,0 +1,41 @@
+{
+  "displayName": "Screen",
+  "fluxCapacitors": 6,
+  "fluxVents": 26,
+  "goalVariant": true,
+  "hullId": "pl_sallyport",
+  "hullMods": [
+    "expanded_deck_crew",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "variantId": "pl_sallyport_Screen",
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "irautolance"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "flak",
+        "WS 002": "flak",
+        "WS 004": "vulcan",
+        "WS 005": "vulcan",
+        "WS 006": "pdburst",
+        "WS 007": "pdburst"
+      }
+    }
+  ],
+  "wings": [
+    "gladius_wing",
+    "gladius_wing",
+    "gladius_wing",
+    "gladius_wing"
+  ]
+}

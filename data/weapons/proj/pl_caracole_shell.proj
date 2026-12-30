@@ -1,0 +1,37 @@
+{
+    "id": "pl_caracole_shell",
+    "specClass": "projectile",
+    "spawnType": "BALLISTIC",
+    "collisionClass": "PROJECTILE_FF",
+    "collisionClassByFighter": "PROJECTILE_FIGHTER",
+    "length": 95.0,
+    "hitGlowRadius": 110,
+    "width": 12.0,
+    "fadeTime": 0.4,
+    "fringeColor": [
+        255,
+        170,
+        70,
+        190
+    ],
+    "coreColor": [
+        255,
+        245,
+        225,
+        230
+    ],
+    "glowColor": [
+        255,
+        170,
+        70,
+        90
+    ],
+    "glowRadius": 45,
+    "textureScrollSpeed": 64.0,
+    "pixelsPerTexel": 5.0,
+    "passThroughMissiles": true,
+    "passThroughFighters": true,
+    "passThroughFightersOnlyWhenDestroyed": true,
+    "bulletSprite": "graphics/missiles/shell_hellbore.png",
+    "onFireEffect": "data.scripts.weapons.TwinShells"
+}

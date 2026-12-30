@@ -1,0 +1,56 @@
+{
+  "displayName": "Siege",
+  "fluxCapacitors": 1,
+  "fluxVents": 10,
+  "goalVariant": true,
+  "hullId": "pl_alcazar_left",
+  "hullMods": [
+    "missleracks",
+    "eccm",
+    "magazines",
+    "turretgyros",
+    "fluxdistributor"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "variantId": "pl_alcazar_left_Siege",
+  "weaponGroups": [
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "gauss"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "hil"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 004": "hydra"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 006": "irautolance"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "devastator",
+        "WS 005": "flak",
+        "WS 007": "pdburst"
+      }
+    }
+  ]
+}

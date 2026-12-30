@@ -1,0 +1,10 @@
+# Preserve game data, sprites and the license byte for byte on every platform.
+/data/** -text whitespace=cr-at-eol
+/graphics/** binary
+/mod_info.json -text whitespace=cr-at-eol
+/LICENSE -text
+*.md text eol=lf
+*.yml text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+/tests/** text eol=lf

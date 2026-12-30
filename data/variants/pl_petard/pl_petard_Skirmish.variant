@@ -1,0 +1,31 @@
+{
+  "displayName": "Skirmish",
+  "fluxCapacitors": 7,
+  "fluxVents": 10,
+  "goalVariant": true,
+  "hullId": "pl_petard",
+  "hullMods": [
+    "hardenedshieldemitter",
+    "turretgyros"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "variantId": "pl_petard_Skirmish",
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 001": "pl_petard_torpedo"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 002": "lightneedler",
+        "WS 003": "lightneedler"
+      }
+    }
+  ]
+}
