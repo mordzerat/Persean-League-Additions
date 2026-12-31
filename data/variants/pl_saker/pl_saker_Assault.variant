@@ -1,0 +1,51 @@
+{
+  "displayName": "Assault",
+  "fluxCapacitors": 0,
+  "fluxVents": 26,
+  "goalVariant": true,
+  "hullId": "pl_saker",
+  "hullMods": [
+    "safetyoverrides",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "variantId": "pl_saker_Assault",
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "GUN SLUG": "pl_twinstroke_slug",
+        "GUN SHELL": "pl_twinstroke_shell"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "chaingun",
+        "WS 004": "chaingun"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 005": "sabotpod",
+        "WS 006": "sabotpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 007": "irpulse",
+        "WS 008": "irpulse",
+        "WS 011": "irpulse",
+        "WS 009": "pdburst",
+        "WS 010": "pdburst"
+      }
+    }
+  ]
+}

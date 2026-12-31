@@ -9,6 +9,14 @@
     "pl_gyrfalcon_Hunter": 2,
     "pl_gyrfalcon_Strike": 2
   },
+  "combatLarge": {
+    "pl_peregrine_Breaker": 2,
+    "pl_peregrine_Hunter": 2,
+    "pl_peregrine_Raider": 2,
+    "pl_saker_Assault": 2,
+    "pl_saker_Bombardier": 2,
+    "pl_saker_Standoff": 2
+  },
   "carrierMedium": {
     "pl_sallyport_Screen": 2,
     "pl_sallyport_Strike": 2,

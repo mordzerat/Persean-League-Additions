@@ -9,6 +9,16 @@ pl_gyrfalcon,SHIP,"Falconers once kept the gyrfalcon for kings. The budget commi
 Each shoulder holds a missile launcher in its leading edge, with the reload tray open behind it. The trays were supposed to have covers. Loaders on the first hull took them off to save eleven seconds, the captain declined to notice, and the yard at Mazalot stopped fitting them.
 
 There is a price for all this. Her plate is thin, and between salvos the gun in her bow is the only heavy weapon aboard. Captains who stay to admire the result are usually relieved of command, in many cases by the enemy.",,,,,
+pl_peregrine,SHIP,"A peregrine folds its wings to dive and spreads them to strike. So does this one.
+
+The League's border squadrons had two problems. Pirates ran from anything heavy, and Hegemony cruisers did not run from anything. The answer was a fast hull with two hinged arms, four missiles on each. Spread, all eight have a clear shot. Folded, they lie in line along the spine, close enough for the crews inside to push new ones out through the hatches, and nothing is left sticking out when the captain opens the drives.
+
+It takes nerve. A Peregrine has to come close, open her wings in front of the enemy and hold them there until the last missile is off. Then she is gone again. Dominator captains are known to turn off the proximity alarm, because by the time it sounds there is nothing left to shoot at.",,,,,
+pl_saker,SHIP,"Two long guns, one beam. The League wanted a heavy cruiser that could keep up a proper bombardment, and its yards could not find room for the recoil gear. So they hung both barrels on a rocking beam and let each gun reload the other. When the port gun kicks back, the beam throws the starboard gun forward, and the drum rolls the next shell across.
+
+Nobody found a way to armor it. The beam, the rods and both drums sit in an open waist behind the yoke, where the crews can reach them, and new hands are told on their first watch to keep their sleeves buttoned. When the guns run hot the whole waist glows like a forge and the vents on the yoke light up. A hot Saker can be seen from a long way off, and few captains wait to see one twice.
+
+She is named for the falcon, or for the old field gun named after the same bird. The League's crews have argued about it for a century.",,,,,
 pl_sallyport,SHIP,"Four launch lanes run slantwise through the flanks of the Sallyport, two to a side. Her wings leave to port and starboard together and close on a target from both directions, so an enemy who turns to meet one half of the strike shows its engines to the other.
 
 Several members of the design board had flown for Mayasura, and all of them had been caught on deck at least once. Their first requirement was that no single hit should be able to close every lane. Their second was a reserve of pilots strapped in and waiting. The yards at Laicaille Habitat asked for a third requirement, namely a budget, and were told that it would follow.
@@ -46,6 +56,10 @@ pl_alcazar_left,SHIP,"The port section of an Alcazar's curtain wall. It has its 
 pl_alcazar_right,SHIP,"The starboard section of an Alcazar's curtain wall. It has its own guns, armor and flux grid, and it carries part of the ship's drives. A gated bridge across the moat is the only way aboard while under way.",,,,,
 pl_culverin_keelgun,WEAPON,"A slug driver nearly as long as the ship that carries it, first ordered as a fixed battery for the defense of Kazeron. The rails run open along the bow so that the crew can change out a worn segment without opening the hull. It cannot be removed, and it cannot be aimed except by turning the ship.",,,,,
 pl_caracole_gun,WEAPON,"Two long barrels on a turntable that takes up the middle of the ship. The port barrel loads kinetic shells and the starboard barrel high explosive, and they fire as a pair. The mount turns full circle and cannot be removed.",,,,,
+pl_twinstroke_slug,WEAPON,"The port half of a pair of guns joined by a rocking beam. It fires heavy slugs that wear down shields. The recoil drives the other gun forward, so the two always fire in turn.",,,,,
+pl_twinstroke_shell,WEAPON,"The starboard half of a pair of guns joined by a rocking beam. It fires heavy shells that break armor. The recoil drives the other gun forward, so the two always fire in turn.",,,,,
+pl_merlin_rack,WEAPON,"Eight guided missiles on open rails, four to a wing, fired in pairs from the root out. The rails do not reload by themselves. New missiles come out of the spine when the wings fold for a Stoop.",,,,,
+pl_stoop,SHIP_SYSTEM,"Folds the wings and opens the drives for a short, very fast dash. While the wings are folded the ship's built-in missile rails are loaded again from the spine. The rails cannot fire until the wings have spread.",Movement,Dash that reloads the built-in missiles.,,The ship's top speed is increased by {{140}} and up to {{8}} missiles are reloaded.,
 pl_wheelabout,SHIP_SYSTEM,"Side thrusters swing the ship round in a couple of seconds, then the main drives burn hard. Turrets turn faster for as long as it lasts, but the turntable falls behind in a hard turn and needs a moment to catch up.",Movement,"Turns the ship fast, then runs.",,,
 pl_petard_torpedo,WEAPON,"A siege warhead with a motor on the end. It has no guidance worth the name. At the range where a Petard lets go, it does not need much.",,,,,
 pl_girandole_launcher,WEAPON,"A revolving magazine with eight cells for Dragonfire torpedoes, built into the hull on an open frame so that a cell which cooks off vents outward. It cannot be removed.",,,,,

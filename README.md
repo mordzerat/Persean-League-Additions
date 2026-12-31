@@ -1,16 +1,16 @@
 # Persean League Additions
 
-**[Download v0.9.8 (ZIP)](https://github.com/mordzerat/Persean-League-Additions/releases/download/v0.9.8/Persean-League-Additions-0.9.8.zip)** · [Release notes](https://github.com/mordzerat/Persean-League-Additions/releases/tag/v0.9.8)
+**[Download v0.10.0 (ZIP)](https://github.com/mordzerat/Persean-League-Additions/releases/download/v0.10.0/Persean-League-Additions-0.10.0.zip)** · [Release notes](https://github.com/mordzerat/Persean-League-Additions/releases/tag/v0.10.0)
 
 **[Starsector 0.98.5a-RC10](https://fractalsoftworks.com/) · Standalone · No required mods**
 
-Line up a frigate’s single siege torpedo, fire a battlecruiser’s main battery over the stern, or hold the line in a fortress that can lose its walls and keep fighting.
+Line up a frigate’s single siege torpedo, fold a strike cruiser’s wings and dive for the next volley, or hold the line in a fortress that can lose its walls and keep fighting.
 
-This pack adds **eight Persean League ships, 24 stock loadouts and 12 missions**. Each class has its own Codex entry, three loadouts and an individual blueprint. The League fields all eight. Seven can turn up on ordinary League markets. Buying the **Alcazar** requires a League commission and Cooperative standing.
+This pack adds **ten Persean League ships, 30 stock loadouts and 15 missions**. Each class has its own Codex entry, three loadouts and an individual blueprint. The League fields all ten. Nine can turn up on ordinary League markets. Buying the **Alcazar** requires a League commission and Cooperative standing.
 
 [Install the pack](#install) · [Find ships in a campaign](#getting-the-ships) · [Try the missions](#missions)
 
-![The eight ships at the same scale](docs/ships.png)
+![The ten ships at the same scale](docs/ships.png)
 
 ## Recommended companions
 
@@ -21,12 +21,12 @@ For the full expansion, pair **Persean League Additions** with both of these opt
 - **[Against the Threat](https://github.com/mordzerat/Against-the-Threat/releases)** adds 30 ships and 70 loadouts. Try a Ravelin with the Screen loadout as a point-defense escort for a slow Culverin. Aegis fits use beam-firing missiles, and ten ships offer an Overridden fit for close combat.
 - **[Navies of the Persean League](https://github.com/mordzerat/Navies-of-the-Persean-League/releases)** gives nine regional commands their own patrol names, doctrines and ship preferences. Look for Gyrfalcons at Mazalot and Culverins at Kazeron. The Alcazar stays with the federal fleet. Hail a regional patrol to ask whose colors it flies.
 
-Together the two ship packs add **38 ships and 94 stock loadouts**. Navies draws from the ships you have enabled and uses existing patrol routes. Install each mod in its own folder and enable each separately.
+Together the two ship packs add **40 ships and 100 stock loadouts**. Navies draws from the ships you have enabled and uses existing patrol routes. Install each mod in its own folder and enable each separately.
 
 ## Install
 
 1. Close Starsector and back up your saves. If you are updating, move the old `Persean League Additions` folder out of `mods` first.
-2. Download `Persean-League-Additions-0.9.8.zip` from the [releases page](https://github.com/mordzerat/Persean-League-Additions/releases). Extract it into the game’s `mods` directory. Check for `mods/Persean League Additions/mod_info.json`.
+2. Download `Persean-League-Additions-0.10.0.zip` from the [releases page](https://github.com/mordzerat/Persean-League-Additions/releases). Extract it into the game’s `mods` directory. Check for `mods/Persean League Additions/mod_info.json`.
 3. Enable **Persean League Additions** in the launcher. Start a campaign, load an existing save or choose **Missions** from the main menu.
 
 In an existing campaign, allow time for markets to restock and new fleets to appear. Keep the mod enabled for that save once you’ve used it. Removing it can leave ships in your fleet or other fleets without their hull data.
@@ -39,6 +39,8 @@ The ships have loaded in the game engine, and automated tests cover the Alcazar 
 | --- | --- | ---: | --- |
 | **Petard** | Torpedo frigate | 6 | Wait for a gap in the target’s shields. The siege torpedo flies straight and takes 80 seconds to reload. |
 | **Gyrfalcon** | Strike destroyer | 12 | Fire both shoulder launchers and use Maneuvering Jets to escape before the enemy can test your thin armor. |
+| **Peregrine** | Strike cruiser | 18 | Spread your wings to fire eight guided missiles. Stoop folds them, throws you forward and loads the rails again. |
+| **Saker** | Heavy cruiser | 26 | Face the target and hold the trigger. The recoil of one gun throws the other forward, so slugs and shells land in turn. |
 | **Sallyport** | Line carrier (cruiser) | 26 | Stay behind your escorts. Four angled launch lanes send wings to port and starboard at once. |
 | **Caracole** | Battlecruiser | 50 | Use Wheel About to open the range. The twin gun turns through 360° to keep firing as you pull away. |
 | **Culverin** | Battleship | 52 | Aim the keel-mounted slug driver by turning the whole ship. Allow 1.5 seconds for the shot to charge. |
@@ -46,11 +48,17 @@ The ships have loaded in the game engine, and automated tests cover the Alcazar 
 | **Triumvirate** | Battleship | 60 | Command the center hull while the outer two aim independently. If you lose one, turn the surviving side toward the enemy. |
 | **Alcazar** | Fortress titan | 85 | Three armed wall sections protect the keep. Raise Fortress Shield under heavy fire and lower it to shoot back. |
 
+### The Peregrine in motion
+
+![The Peregrine fires eight missiles, folds her wings to dive and reload, and spreads them again](docs/peregrine.gif)
+
+Drawn from the mod’s own scripts and pictures, not recorded in the game.
+
 ### Sprite sheet
 
 Click for a full-size view of the ships, moving parts and breakaway sections of the Triumvirate and Alcazar. In battle, small thrusters along the flanks light up as the ships turn.
 
-[![The eight ships, their moving parts in action, and the separate sections of the Triumvirate and the Alcazar](docs/sprites.png)](docs/sprites.png)
+[![The ten ships, their moving parts in action, and the separate sections of the Triumvirate and the Alcazar](docs/sprites.png)](docs/sprites.png)
 
 ## Getting the ships
 
@@ -58,9 +66,9 @@ Click for a full-size view of the ships, moving parts and breakaway sections of 
 
 **To buy an Alcazar**, hold a **Persean League commission**, reach **Cooperative** standing and visit a League military market. The hull’s base value is 850,000 credits. Each eligible market has a 34% monthly chance of offering one. Revisiting in the same month gives the same result. After a sale, that market waits 90 days before it can offer another.
 
-**To build your own**, look for individual Midline blueprints while exploring or raid a League world for blueprints. All eight classes, including the Alcazar, have rare blueprints outside the standard packages. Once you learn one, your colonies can build that ship without a commission.
+**To build your own**, look for individual Midline blueprints while exploring or raid a League world for blueprints. All ten classes, including the Alcazar, have rare blueprints outside the standard packages. Once you learn one, your colonies can build that ship without a commission.
 
-**Recovery after battle** follows the usual rules. League fleets can field all eight classes, with the Alcazar the rarest capital. Fleet crews may replace weapons in the stock loadouts with equipment the League can supply.
+**Recovery after battle** follows the usual rules. League fleets can field all ten classes, with the Alcazar the rarest capital. Fleet crews may replace weapons in the stock loadouts with equipment the League can supply.
 
 ## Missions
 
@@ -80,6 +88,9 @@ Choose **Missions** in the main menu to fly any of the ships without starting a 
 | League 10 - Out of Reach | Medium | Caracole | Take a battle line apart before it can close. |
 | League 11 - No Answer | Hard | Caracole | Beat a fleet of unknown ships that do not answer hails. |
 | League 12 - Stoop | Medium | Gyrfalcon | Break a Hegemony cruiser in one pass and get clear. |
+| League 13 - Broadside | Medium | Saker | Hold the gap against a Hegemony battle group. |
+| League 14 - Open Wings | Medium | Peregrine | Break a Hegemony patrol before its guns come round. |
+| League 15 - Vermin | Easy | Peregrine | Chase down a pirate band on your own. |
 
 ## Contributing
 

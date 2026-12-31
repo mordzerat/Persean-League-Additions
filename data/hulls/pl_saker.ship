@@ -1,0 +1,463 @@
+{
+    "bounds": [
+        110,
+        31,
+        91,
+        47,
+        46,
+        68,
+        35,
+        67,
+        28,
+        51,
+        -1,
+        53,
+        -9,
+        42,
+        -48,
+        83,
+        -87,
+        96,
+        -100,
+        89,
+        -106,
+        17,
+        -118,
+        12,
+        -118,
+        -12,
+        -106,
+        -17,
+        -100,
+        -89,
+        -87,
+        -96,
+        -48,
+        -83,
+        -9,
+        -42,
+        -1,
+        -53,
+        28,
+        -51,
+        35,
+        -67,
+        46,
+        -68,
+        91,
+        -47,
+        110,
+        -31
+    ],
+    "builtInMods": [
+        "pl_side_thrusters"
+    ],
+    "center": [
+        99,
+        122
+    ],
+    "collisionRadius": 148,
+    "coversColor": "",
+    "engineSlots": [
+        {
+            "angle": 180,
+            "contrailSize": 40,
+            "length": 52,
+            "location": [
+                -116,
+                -8.5
+            ],
+            "style": "MIDLINE",
+            "width": 13
+        },
+        {
+            "angle": 180,
+            "contrailSize": 40,
+            "length": 40,
+            "location": [
+                -103,
+                -32.5
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 40,
+            "length": 44,
+            "location": [
+                -104,
+                -43.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 180,
+            "contrailSize": 40,
+            "length": 46,
+            "location": [
+                -104,
+                -57.5
+            ],
+            "style": "MIDLINE",
+            "width": 10
+        },
+        {
+            "angle": 180,
+            "contrailSize": 40,
+            "length": 52,
+            "location": [
+                -116,
+                8.5
+            ],
+            "style": "MIDLINE",
+            "width": 13
+        },
+        {
+            "angle": 180,
+            "contrailSize": 40,
+            "length": 40,
+            "location": [
+                -103,
+                32.5
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 180,
+            "contrailSize": 40,
+            "length": 44,
+            "location": [
+                -104,
+                43.5
+            ],
+            "style": "MIDLINE",
+            "width": 9
+        },
+        {
+            "angle": 180,
+            "contrailSize": 40,
+            "length": 46,
+            "location": [
+                -104,
+                57.5
+            ],
+            "style": "MIDLINE",
+            "width": 10
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 18,
+            "location": [
+                42,
+                66.1
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 18,
+            "location": [
+                42,
+                -66.1
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": 90,
+            "contrailSize": 8,
+            "length": 18,
+            "location": [
+                -83,
+                93.3
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        },
+        {
+            "angle": -90,
+            "contrailSize": 8,
+            "length": 18,
+            "location": [
+                -83,
+                -93.3
+            ],
+            "style": "MIDLINE",
+            "width": 7
+        }
+    ],
+    "height": 235,
+    "hullId": "pl_saker",
+    "hullName": "Saker",
+    "hullSize": "CRUISER",
+    "shieldCenter": [
+        0,
+        0
+    ],
+    "shieldRadius": 140,
+    "spriteName": "graphics/ships/pl_saker/pl_saker.png",
+    "style": "MIDLINE",
+    "viewOffset": 0,
+    "weaponSlots": [
+        {
+            "angle": 0,
+            "arc": 10,
+            "id": "GUN SLUG",
+            "locations": [
+                96,
+                11
+            ],
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "BUILT_IN"
+        },
+        {
+            "angle": 0,
+            "arc": 10,
+            "id": "GUN SHELL",
+            "locations": [
+                96,
+                -11
+            ],
+            "mount": "HARDPOINT",
+            "size": "LARGE",
+            "type": "BUILT_IN"
+        },
+        {
+            "angle": 20,
+            "arc": 210,
+            "id": "WS 003",
+            "locations": [
+                57,
+                43
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": -20,
+            "arc": 210,
+            "id": "WS 004",
+            "locations": [
+                57,
+                -43
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "BALLISTIC"
+        },
+        {
+            "angle": 25,
+            "arc": 130,
+            "id": "WS 005",
+            "locations": [
+                -51,
+                48
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "MISSILE"
+        },
+        {
+            "angle": -25,
+            "arc": 130,
+            "id": "WS 006",
+            "locations": [
+                -51,
+                -48
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "MISSILE"
+        },
+        {
+            "angle": 30,
+            "arc": 200,
+            "id": "WS 007",
+            "locations": [
+                82.4,
+                36
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": -30,
+            "arc": 200,
+            "id": "WS 008",
+            "locations": [
+                82.4,
+                -36
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": 115,
+            "arc": 210,
+            "id": "WS 009",
+            "locations": [
+                -66,
+                72.6
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": -115,
+            "arc": 210,
+            "id": "WS 010",
+            "locations": [
+                -66,
+                -72.6
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": 0,
+            "arc": 240,
+            "id": "WS 011",
+            "locations": [
+                67,
+                0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "ENERGY"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "DRUM1",
+            "locations": [
+                13.0,
+                41.0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "DECORATIVE"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "DRUM2",
+            "locations": [
+                13.0,
+                -41.0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "DECORATIVE"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "WORKS",
+            "locations": [
+                52.0,
+                -0.0
+            ],
+            "mount": "TURRET",
+            "size": "LARGE",
+            "type": "DECORATIVE"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "HEAT1",
+            "locations": [
+                102.0,
+                11.0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "DECORATIVE"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "HEAT2",
+            "locations": [
+                102.0,
+                -11.0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "DECORATIVE"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "WAIST",
+            "locations": [
+                10.0,
+                -0.0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "DECORATIVE"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "VENTS",
+            "locations": [
+                58.0,
+                -0.0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "DECORATIVE"
+        },
+        {
+            "angle": 0,
+            "arc": 0,
+            "id": "LIGHTS",
+            "locations": [
+                -52.0,
+                -0.0
+            ],
+            "mount": "TURRET",
+            "size": "MEDIUM",
+            "type": "DECORATIVE"
+        },
+        {
+            "angle": 0,
+            "arc": 140,
+            "id": "DISH",
+            "locations": [
+                -78,
+                0
+            ],
+            "mount": "TURRET",
+            "size": "SMALL",
+            "type": "DECORATIVE"
+        }
+    ],
+    "width": 198,
+    "builtInWeapons": {
+        "GUN SLUG": "pl_twinstroke_slug",
+        "GUN SHELL": "pl_twinstroke_shell",
+        "DRUM1": "pl_saker_drum1",
+        "DRUM2": "pl_saker_drum2",
+        "WORKS": "pl_saker_works",
+        "HEAT1": "pl_saker_heat1",
+        "HEAT2": "pl_saker_heat2",
+        "WAIST": "pl_saker_waist",
+        "VENTS": "pl_saker_vents",
+        "LIGHTS": "pl_saker_lights",
+        "DISH": "sensordish"
+    }
+}

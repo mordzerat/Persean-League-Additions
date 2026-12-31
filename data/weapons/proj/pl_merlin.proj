@@ -1,0 +1,68 @@
+{
+    "id": "pl_merlin",
+    "specClass": "missile",
+    "missileType": "MISSILE",
+    "onFireEffect": "data.scripts.weapons.PeregrineMissile",
+    "sprite": "graphics/missiles/missile_salamander.png",
+    "size": [
+        11,
+        22
+    ],
+    "center": [
+        5.5,
+        11
+    ],
+    "collisionRadius": 14,
+    "collisionClass": "MISSILE_NO_FF",
+    "explosionColor": [
+        255,
+        140,
+        60,
+        255
+    ],
+    "explosionRadius": 120,
+    "flameoutTime": 1,
+    "noEngineGlowTime": 0.5,
+    "fadeTime": 0.5,
+    "engineSpec": {
+        "turnAcc": 320,
+        "turnRate": 110,
+        "acc": 700,
+        "dec": 500
+    },
+    "engineSlots": [
+        {
+            "id": "ES1",
+            "loc": [
+                -10,
+                0
+            ],
+            "style": "CUSTOM",
+            "styleSpec": {
+                "mode": "QUAD_STRIP",
+                "engineColor": [
+                    255,
+                    150,
+                    60,
+                    255
+                ],
+                "contrailDuration": 1.1,
+                "contrailWidthMult": 1.2,
+                "contrailWidthAddedFractionAtEnd": 2.4,
+                "contrailMinSeg": 5,
+                "contrailMaxSpeedMult": 0.4,
+                "contrailAngularVelocityMult": 0.5,
+                "contrailColor": [
+                    150,
+                    130,
+                    110,
+                    110
+                ],
+                "type": "SMOKE"
+            },
+            "width": 8.0,
+            "length": 42.0,
+            "angle": 180.0
+        }
+    ]
+}

@@ -9,3 +9,25 @@ Launch lane,pl_sallyport_lane3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,
 Launch lane,pl_sallyport_lane4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98215
 Culverin Keel Gun,pl_culverin_keelgun,3,,50000,1300,,2000,,400,2,0,,,,KINETIC,2400,,1.5,6.5,,,,,,,,1600,,,800,,,"SYSTEM,SHOW_IN_CODEX",,,,,Anti Shield,,,,,Fires a single heavy slug along the keel. The whole ship must be turned to aim it.,,,,,98000
 Caracole Turntable Gun,pl_caracole_gun,3,,60000,1200,,1000,,150,9,0,,,,KINETIC,1000,,0.5,3.3,2,0.2,,,,,,1200,,,600,,,"SYSTEM,SHOW_IN_CODEX",,,,,Long Range,,,,,"Fires two shells at a time. The port barrel loads kinetic shells, the starboard barrel high-explosive ones of the same weight. The mount turns full circle.",,,,,98300
+Twinstroke Cannon (Slug),pl_twinstroke_slug,3,,15000,900,,400,,60,12,0,,,,KINETIC,320,,0.3,2.1,,,,,,,,1100,,,350,,,"SYSTEM,SHOW_IN_CODEX",,,,,Anti Shield,,,,,Fires in turn with the high explosive gun beside it.,,,,,98620
+Twinstroke Cannon (Shell),pl_twinstroke_shell,3,,15000,900,,400,,60,12,0,,,,HIGH_EXPLOSIVE,320,,0.3,2.1,,,,,,,,900,,,350,,,"SYSTEM,SHOW_IN_CODEX",,,,,Anti Armor,,,,,Fires in turn with the kinetic gun beside it.,,,,,98621
+Saker machinery,pl_saker_drum1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98630
+Saker machinery,pl_saker_drum2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98631
+Saker machinery,pl_saker_works,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98632
+Saker machinery,pl_saker_heat1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98633
+Saker machinery,pl_saker_heat2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98634
+Saker machinery,pl_saker_waist,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98635
+Saker machinery,pl_saker_vents,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98636
+Saker machinery,pl_saker_lights,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98637
+Merlin Missile Rails,pl_merlin_rack,3,,12000,1400,,400,,10,0,0,8,,,HIGH_EXPLOSIVE,0,,0,1.5,8,0.11,,,,,,460,120,3.8,150,,,"SYSTEM,SHOW_IN_CODEX,DO_NOT_AIM,DO_NOT_CONSERVE",,,,,Strike,Fast,Good,,,Reloaded by the Stoop ship system.,,,,,98650
+Peregrine machinery,pl_peregrine_wings,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98660
+Peregrine machinery,pl_peregrine_miss1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98661
+Peregrine machinery,pl_peregrine_miss2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98662
+Peregrine machinery,pl_peregrine_miss3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98663
+Peregrine machinery,pl_peregrine_miss4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98664
+Peregrine machinery,pl_peregrine_miss5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98665
+Peregrine machinery,pl_peregrine_miss6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98666
+Peregrine machinery,pl_peregrine_miss7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98667
+Peregrine machinery,pl_peregrine_miss8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98668
+Peregrine machinery,pl_peregrine_burn,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98669
+Peregrine machinery,pl_peregrine_lights,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,SYSTEM,,,,,,,,,,,,,,,98670

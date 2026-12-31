@@ -1,0 +1,27 @@
+{
+    "id": "pl_twinstroke_shell_shot",
+    "specClass": "projectile",
+    "spawnType": "BALLISTIC",
+    "collisionClass": "PROJECTILE_FF",
+    "collisionClassByFighter": "PROJECTILE_FIGHTER",
+    "onFireEffect": "data.scripts.weapons.SakerShot",
+    "length": 55.0,
+    "width": 11.0,
+    "fadeTime": 0.35,
+    "fringeColor": [
+        255,
+        140,
+        40,
+        220
+    ],
+    "coreColor": [
+        255,
+        235,
+        205,
+        235
+    ],
+    "hitGlowRadius": 110,
+    "textureScrollSpeed": 64.0,
+    "pixelsPerTexel": 5.0,
+    "bulletSprite": "graphics/missiles/shell_hellbore.png"
+}

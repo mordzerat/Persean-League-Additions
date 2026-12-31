@@ -1,0 +1,51 @@
+{
+  "displayName": "Standoff",
+  "fluxCapacitors": 10,
+  "fluxVents": 30,
+  "goalVariant": true,
+  "hullId": "pl_saker",
+  "hullMods": [
+    "targetingunit",
+    "reinforcedhull"
+  ],
+  "permaMods": [],
+  "sMods": [],
+  "variantId": "pl_saker_Standoff",
+  "weaponGroups": [
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "GUN SLUG": "pl_twinstroke_slug",
+        "GUN SHELL": "pl_twinstroke_shell"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 003": "heavyneedler",
+        "WS 004": "heavyneedler"
+      }
+    },
+    {
+      "autofire": false,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 005": "annihilatorpod",
+        "WS 006": "annihilatorpod"
+      }
+    },
+    {
+      "autofire": true,
+      "mode": "LINKED",
+      "weapons": {
+        "WS 007": "pdburst",
+        "WS 008": "pdburst",
+        "WS 011": "pdburst",
+        "WS 009": "pdburst",
+        "WS 010": "pdburst"
+      }
+    }
+  ]
+}

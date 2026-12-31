@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-SHIPS = {"pl_petard", "pl_gyrfalcon", "pl_sallyport", "pl_caracole", "pl_culverin", "pl_girandole", "pl_triumvirate", "pl_alcazar"}
+SHIPS = {"pl_petard", "pl_gyrfalcon", "pl_peregrine", "pl_saker", "pl_sallyport", "pl_caracole", "pl_culverin", "pl_girandole", "pl_triumvirate", "pl_alcazar"}
 COMMISSION_ONLY = {"pl_alcazar"}
 # Tags that would hand a hull to another faction, a blueprint package or the mercenaries.
 LEAKS = {"base_bp", "midline_bp", "lowtech_bp", "hightech_bp", "pirate_bp", "LP_bp", "LG_bp", "ind", "merc", "persean"}
@@ -48,7 +48,7 @@ def static(core):
         assert spec["hullId"] == hid and have(spec["spriteName"]), hid
         assert not hulls[hid]["system id"] or hulls[hid]["system id"] in systems, hid
         assert set(spec.get("builtInMods", [])) <= mods.keys() | game_mods.keys(), hid
-        assert set(spec.get("builtInWeapons", {}).values()) <= weapons.keys(), hid
+        assert set(spec.get("builtInWeapons", {}).values()) <= weapons.keys() | game_weapons.keys(), hid
         tags = {t.strip() for t in hulls[hid]["tags"].split(",")}
         assert not tags & LEAKS, (hid, tags & LEAKS)
         if hid in SHIPS:
@@ -69,8 +69,13 @@ def static(core):
                 assert slots[slot]["type"] == "STATION_MODULE" and other in variants, (vid, slot, other)
     for p in (DATA / "weapons").rglob("*.*"):
         if p.suffix in (".wpn", ".proj"):
-            for picture in re.findall(r'"(graphics/[^"]+\.png)"', p.read_text(encoding="cp1252")):
+            text = p.read_text(encoding="cp1252")
+            for picture in re.findall(r'"(graphics/[^"]+\.png)"', text):
                 assert have(picture), (p.name, picture)
+                if '"numFrames"' in text and picture.endswith("_00.png"):
+                    assert all(have(picture.replace("_00.png", f"_{n:02}.png")) for n in range(json.loads(text)["numFrames"])), (p.name, "a picture of the animation is missing")
+            for script in re.findall(r'"(data\.scripts[\w.]+)"', text):
+                assert have(script.replace(".", "/") + ".java"), (p.name, script)
 
     texts = {(r["id"], r["type"]): r["text1"] for r in rows(DATA / "strings/descriptions.csv").values()}
     wanted = {(h, "SHIP") for h in hulls} | {(s, "SHIP_SYSTEM") for s in own_systems} | {(w, "WEAPON") for w, r in weapons.items() if "SHOW_IN_CODEX" in r["hints"]}
@@ -97,7 +102,7 @@ def static(core):
         fleet = re.findall(r'addToFleet\(FleetSide\.\w+, "(\w+)"', (d / "MissionDefinition.java").read_text())
         assert fleet and set(fleet) <= known, (m, set(fleet) - known)
     info = read(ROOT / "mod_info.json")
-    assert info["gameVersion"] == "0.98.5a-RC10" and f"Additions {info['version']}**" in (ROOT / "README.md").read_text(encoding="utf8")
+    assert info["gameVersion"] == "0.98.5a-RC10" and f"Download v{info['version']} (ZIP)" in (ROOT / "README.md").read_text(encoding="utf8")
     print(f"PASS {len(hulls)} hulls, {len(variants)} loadouts, {len(texts)} descriptions, {len(missions)} missions")
     a = hulls["pl_alcazar"]
     drops = {r["commodity"] for r in csv.DictReader((core / "data/campaign/procgen/drop_groups.csv").open(encoding="cp1252"))}
