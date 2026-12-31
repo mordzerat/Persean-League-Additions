@@ -2,8 +2,9 @@
   "id": "pl_additions",
   "name": "Persean League Additions",
   "author": "mordzerat",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "gameVersion": "0.98.5a-RC10",
   "description": "Ten new Persean League ships for Starsector 0.98.5a-RC10, from a torpedo frigate to a fortress whose walls break away. Nine are sold on League markets. The Alcazar is sold only to captains who hold a League commission. Every ship has its own blueprint. Includes fifteen missions.",
+  "jars": ["jars/PerseanLeagueAdditions.jar"],
   "modPlugin": "data.scripts.PersLeagueAdditionsPlugin"
 }

@@ -8,3 +8,6 @@
 .gitignore text eol=lf
 .gitattributes text eol=lf
 /tests/** text eol=lf
+/src/** -text whitespace=cr-at-eol
+/jars/*.jar binary
+/build.py text eol=lf

@@ -1,6 +1,8 @@
 # Persean League Additions
 
-**[Download v0.10.0 (ZIP)](https://github.com/mordzerat/Persean-League-Additions/releases/download/v0.10.0/Persean-League-Additions-0.10.0.zip)** · [Release notes](https://github.com/mordzerat/Persean-League-Additions/releases/tag/v0.10.0)
+**[Download v0.10.1 (ZIP)](https://github.com/mordzerat/Persean-League-Additions/releases/download/v0.10.1/Persean-League-Additions-0.10.1.zip)** · [Release notes](https://github.com/mordzerat/Persean-League-Additions/releases/tag/v0.10.1)
+
+**v0.10.1** ships the plugin, hullmods, weapons, ship systems and all 15 missions in `jars/PerseanLeagueAdditions.jar`. Ship data and gameplay are unchanged from v0.10.0.
 
 **[Starsector 0.98.5a-RC10](https://fractalsoftworks.com/) · Standalone · No required mods**
 
@@ -26,7 +28,7 @@ Together the two ship packs add **40 ships and 100 stock loadouts**. Navies draw
 ## Install
 
 1. Close Starsector and back up your saves. If you are updating, move the old `Persean League Additions` folder out of `mods` first.
-2. Download `Persean-League-Additions-0.10.0.zip` from the [releases page](https://github.com/mordzerat/Persean-League-Additions/releases). Extract it into the game’s `mods` directory. Check for `mods/Persean League Additions/mod_info.json`.
+2. Download `Persean-League-Additions-0.10.1.zip` from the [releases page](https://github.com/mordzerat/Persean-League-Additions/releases). Extract it into the game’s `mods` directory. Check for `mods/Persean League Additions/mod_info.json` and `jars/PerseanLeagueAdditions.jar` inside the mod.
 3. Enable **Persean League Additions** in the launcher. Start a campaign, load an existing save or choose **Missions** from the main menu.
 
 In an existing campaign, allow time for markets to restock and new fleets to appear. Keep the mod enabled for that save once you’ve used it. Removing it can leave ships in your fleet or other fleets without their hull data.
@@ -95,6 +97,10 @@ Choose **Missions** in the main menu to fly any of the ships without starting a 
 ## Contributing
 
 For bug reports, balance feedback and testing instructions, see the [contribution guide](CONTRIBUTING.md). Before your first pull request, read the [contributor agreement](CONTRIBUTOR-AGREEMENT.md) and follow the signing instructions in the [contributor list](CONTRIBUTORS.md).
+
+## Rebuild the install ZIP
+
+The source is in `src/`. With JDK 17 on your PATH and Python 3.10 or newer, run `python build.py "/path/to/starsector-core"`. The build compiles the JAR, runs the tests against it and writes the ZIP and SHA-256 checksum to `release/`.
 
 ## Credits and license
 

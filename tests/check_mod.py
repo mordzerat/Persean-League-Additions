@@ -1,8 +1,9 @@
 """Check the mod against a local Starsector installation without starting it. Needs Python 3.10+ and JDK 17.
 
-    python -B tests/check_mod.py "C:/Program Files (x86)/Fractal Softworks/Starsector/starsector-core"
+    python -B tests/check_mod.py "/path/to/starsector-core"
 """
-import argparse, csv, json, re, subprocess, tempfile
+import argparse, csv, json, os, re, subprocess, tempfile
+from zipfile import ZipFile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,7 +35,7 @@ def static(core):
     assert not own_systems.keys() & systems.keys(), "an ID is already used by the game"
     for sid in own_systems:
         spec = read(DATA / f"shipsystems/{sid}.system")
-        assert spec["id"] == sid and all((ROOT / (spec[k].replace(".", "/") + ".java")).is_file() for k in ("statsScript", "aiScript")), sid
+        assert spec["id"] == sid and all((ROOT / "src" / (spec[k].replace(".", "/") + ".java")).is_file() for k in ("statsScript", "aiScript")), sid
     systems.update(own_systems)
     have = lambda p: (ROOT / p).is_file() or (core / p).is_file()
 
@@ -75,7 +76,7 @@ def static(core):
                 if '"numFrames"' in text and picture.endswith("_00.png"):
                     assert all(have(picture.replace("_00.png", f"_{n:02}.png")) for n in range(json.loads(text)["numFrames"])), (p.name, "a picture of the animation is missing")
             for script in re.findall(r'"(data\.scripts[\w.]+)"', text):
-                assert have(script.replace(".", "/") + ".java"), (p.name, script)
+                assert (ROOT / "src" / (script.replace(".", "/") + ".java")).is_file(), (p.name, script)
 
     texts = {(r["id"], r["type"]): r["text1"] for r in rows(DATA / "strings/descriptions.csv").values()}
     wanted = {(h, "SHIP") for h in hulls} | {(s, "SHIP_SYSTEM") for s in own_systems} | {(w, "WEAPON") for w, r in weapons.items() if "SHOW_IN_CODEX" in r["hints"]}
@@ -99,7 +100,8 @@ def static(core):
     for m in missions:
         d = DATA / "missions" / m
         assert all((d / f).stat().st_size for f in ("descriptor.json", "icon.jpg", "mission_text.txt"))
-        fleet = re.findall(r'addToFleet\(FleetSide\.\w+, "(\w+)"', (d / "MissionDefinition.java").read_text())
+        source = ROOT / "src/data/missions" / m / "MissionDefinition.java"
+        fleet = re.findall(r'addToFleet\(FleetSide\.\w+, "(\w+)"', source.read_text(encoding="utf-8"))
         assert fleet and set(fleet) <= known, (m, set(fleet) - known)
     info = read(ROOT / "mod_info.json")
     assert info["gameVersion"] == "0.98.5a-RC10" and f"Download v{info['version']} (ZIP)" in (ROOT / "README.md").read_text(encoding="utf8")
@@ -113,11 +115,18 @@ def static(core):
 
 def scripts(core, bin, alcazar):
     with tempfile.TemporaryDirectory() as out:
-        cp = str(core / "*")
-        sources = [*map(str, DATA.rglob("*.java")), *map(str, (ROOT / "tests").glob("*.java"))]
-        subprocess.run([bin + "javac", "-nowarn", "-proc:none", "-cp", cp, "-d", out, *sources], check=True)
-        subprocess.run([bin + "java", "-Djava.awt.headless=true", "-cp", f"{out};{cp}", "CampaignAccess", *alcazar], check=True)
-        subprocess.run([bin + "java", "-Djava.awt.headless=true", "-cp", f"{out};{cp}", "WheelCheck"], check=True)
+        jar = ROOT / read(ROOT / "mod_info.json")["jars"][0]
+        assert not any(DATA.rglob("*.java")), "Unexpected loose Java script"
+        with ZipFile(jar) as archive:
+            expected = {p.relative_to(ROOT / "src").with_suffix(".class").as_posix() for p in (ROOT / "src").rglob("*.java")}
+            assert expected <= set(archive.namelist()), expected - set(archive.namelist())
+        cp = os.pathsep.join(map(str, (jar, core / "*")))
+        sources = sorted((ROOT / "tests").glob("*.java"))
+        subprocess.run([bin + "javac", "--release", "17", "-encoding", "UTF-8", "-proc:none", "-cp", cp, "-d", out, *sources], check=True)
+        java = [bin + "java", "-Djava.awt.headless=true", "-cp", out + os.pathsep + cp]
+        subprocess.run([*java, "CampaignAccess", *alcazar], check=True)
+        subprocess.run([*java, "WheelCheck"], check=True)
+        subprocess.run([*java, "CheckJar", str(jar)], check=True)
 
 
 if __name__ == "__main__":
