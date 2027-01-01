@@ -1,0 +1,10 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/mordzerat/Persean-League-Additions/main/data/config/version/pl_additions.version",
+  "modName": "Persean League Additions",
+  "directDownloadURL": "https://github.com/mordzerat/Persean-League-Additions/releases/latest",
+  "modVersion": {
+    "major": 0,
+    "minor": 10,
+    "patch": 1
+  }
+}
